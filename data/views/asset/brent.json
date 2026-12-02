@@ -1544,29 +1544,25 @@
    "date": "2026-11-30",
    "close": 91.5,
    "written_at": "2026-11-30T08:36:58Z"
+  },
+  {
+   "id": "snap-Brent-2026-12-01",
+   "kind": "snapshot",
+   "asset": "Brent",
+   "date": "2026-12-01",
+   "close": 94.790001,
+   "written_at": "2026-12-02T10:58:07Z"
+  },
+  {
+   "id": "snap-Brent-2026-12-02",
+   "kind": "snapshot",
+   "asset": "Brent",
+   "date": "2026-12-02",
+   "close": 96.25,
+   "written_at": "2026-12-02T10:58:07Z"
   }
  ],
  "moves": [
-  {
-   "id": "move-Brent-2026-10-21",
-   "kind": "move",
-   "asset": "Brent",
-   "date": "2026-10-21",
-   "pct_change": 0.446,
-   "direction": "up",
-   "significant": false,
-   "written_at": "2026-10-21T05:01:48Z"
-  },
-  {
-   "id": "move-Brent-2026-04-17",
-   "kind": "move",
-   "asset": "Brent",
-   "date": "2026-04-17",
-   "pct_change": -9.065,
-   "direction": "down",
-   "significant": true,
-   "written_at": "2026-09-03T17:31:57Z"
-  },
   {
    "id": "move-Brent-2026-03-26",
    "kind": "move",
@@ -2006,6 +2002,16 @@
    "direction": "up",
    "significant": true,
    "written_at": "2026-09-03T17:31:57Z"
+  },
+  {
+   "id": "move-Brent-2026-12-01",
+   "kind": "move",
+   "asset": "Brent",
+   "date": "2026-12-01",
+   "pct_change": 3.596,
+   "direction": "up",
+   "significant": true,
+   "written_at": "2026-12-02T11:03:43Z"
   },
   {
    "id": "move-Brent-2026-09-29",
@@ -2458,6 +2464,16 @@
    "written_at": "2026-09-03T17:31:57Z"
   },
   {
+   "id": "move-Brent-2026-12-02",
+   "kind": "move",
+   "asset": "Brent",
+   "date": "2026-12-02",
+   "pct_change": 1.54,
+   "direction": "up",
+   "significant": true,
+   "written_at": "2026-12-02T11:03:43Z"
+  },
+  {
    "id": "move-Brent-2026-10-05",
    "kind": "move",
    "asset": "Brent",
@@ -2749,6 +2765,45 @@
   }
  ],
  "causal_notes": [
+  {
+   "id": "note-fc3fa891c463",
+   "kind": "causal_notes",
+   "asset": "Brent",
+   "move_id": "move-Brent-2026-12-02",
+   "move_date": "2026-12-02",
+   "event_ids": [
+    "evt-563659ee9f90"
+   ],
+   "reasoning": "Bill for a ‘just‑in‑case’ system raises supply‑disruption fears, pushing Brent up.",
+   "confidence": 60,
+   "hypothesis_status": "proposed",
+   "written_at": "2026-12-02T11:04:17Z",
+   "events": [
+    {
+     "id": "evt-563659ee9f90",
+     "event_type": "economic",
+     "severity": 3,
+     "region": "Global",
+     "summary": "Financial Times reports the energy sector faces a $675bn bill for a 'just in case' system intended to reduce disruption.",
+     "date": "2026-11-30"
+    }
+   ],
+   "pct_change": 1.54
+  },
+  {
+   "id": "note-33081f599bdb",
+   "kind": "causal_notes",
+   "asset": "Brent",
+   "move_id": "move-Brent-2026-12-01",
+   "move_date": "2026-12-01",
+   "event_ids": [],
+   "reasoning": "None of the listed events explain a 3.6% rise; supply forecasts predict lower prices.",
+   "confidence": 30,
+   "hypothesis_status": "proposed",
+   "written_at": "2026-12-02T11:04:56Z",
+   "events": [],
+   "pct_change": 3.596
+  },
   {
    "id": "note-8afbfb178a07",
    "kind": "causal_notes",
@@ -3447,56 +3502,6 @@
     }
    ],
    "pct_change": 2.561
-  },
-  {
-   "id": "note-acf8691319d2",
-   "kind": "causal_notes",
-   "asset": "Brent",
-   "move_id": "move-Brent-2026-09-11",
-   "move_date": "2026-09-11",
-   "event_ids": [
-    "evt-f695a1d290fc"
-   ],
-   "reasoning": "Analysts forecast sustained high prices, boosting bullish sentiment and demand expectations, driving Brent up.",
-   "confidence": 60,
-   "hypothesis_status": "proposed",
-   "written_at": "2026-10-13T06:57:43Z",
-   "events": [
-    {
-     "id": "evt-f695a1d290fc",
-     "event_type": "economic",
-     "severity": 3,
-     "region": "Global",
-     "summary": "Oil analysts project WTI and Brent prices to remain leading market drivers, shaping global energy outlook.",
-     "date": "2026-09-11"
-    }
-   ],
-   "pct_change": 1.866
-  },
-  {
-   "id": "note-ab6a90c82fa3",
-   "kind": "causal_notes",
-   "asset": "Brent",
-   "move_id": "move-Brent-2026-09-10",
-   "move_date": "2026-09-10",
-   "event_ids": [
-    "evt-b2f97ff16e52"
-   ],
-   "reasoning": "Apple product launch and Trump's announced energy investments on Sep 9 raised demand expectations, pushing Brent up on Sep 10.",
-   "confidence": 70,
-   "hypothesis_status": "proposed",
-   "written_at": "2026-10-13T19:26:52Z",
-   "events": [
-    {
-     "id": "evt-b2f97ff16e52",
-     "event_type": "economic",
-     "severity": 3,
-     "region": "Global",
-     "summary": "Brent crude oil hits $100 as Apple launches new products and Trump announces energy investments.",
-     "date": "2026-09-09"
-    }
-   ],
-   "pct_change": 1.811
   }
  ],
  "predictions": [
@@ -4023,606 +4028,604 @@
  ],
  "events": [
   {
-   "id": "evt-52a68a7ea9da",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T23:46:40Z",
-   "event_type": "economic",
-   "severity": 4,
-   "region": "Global",
-   "summary": "Copper prices fell, heading for largest monthly loss in 15 years as inventories weigh.",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdnpWR1V3eTA3YVpuYVFBUXRSYVA5NzRrc0YtelpxekdXdWg0Q0F0WVJ4VlEySjBsalNBVjVrZU5id2ktbE82TldNREFGZVRFTWZteS1NX1YtNUx2MmZITWxLQU83T29NeG9XQUFNcDJpRmRiMXpra2pNZVVkaEw3LTZkcGVpVHhZTENMYllPVDg5c2dVRzdNeEljMFBZWVR0eGo1LXIwcGk1bVlna0lYcURmMTJ2b3Z0?oc=5"
-  },
-  {
-   "id": "evt-76226868a4b2",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T19:31:16Z",
+   "id": "evt-9239704f86f8",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T16:16:04Z",
    "event_type": "economic",
    "severity": 2,
    "region": "US",
-   "summary": "North Carolina ends gas tax suspension, raising gasoline prices for motorists.",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX01yWU11eEtpQnh0MWRlN29qRFJjd1QxU1dpVVZRS0RFejBEVjdQLWZnQndyWEZZdjhmVGY5bFk5V0pGdi00OHZqRU1jdVdjSHNVTThvREpYdlZQQmNTS2lpMTQySk5rUDhMbHBVU2JZS1NNeS1mNnh6a0Z3V0ljck8tT3pjV1B5aThXT3pyM0VWVWk5bXNGTXhlcUFodjJoYjlNTVQ3MXp0SVVSZnhJ?oc=5",
-   "similar_count": 1
+   "summary": "Analysis compares risk of Caterpillar vs Deere, evaluating cost and valuation.",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHM0ZU1PT3VMMUFsUGl1Y1BLNkVnRGpCRTZTSFlSY0NvNWhMaUd5NUFhOTR5a1o5QjNqYW9WU2xJem5VS25GTHlUcHlVVnE4U3VMRVBTUFlPZ194YXZiSWNObGphazJYdWhGZ0NPZFVfWFFKekFOblJoQVlwVGlNUFF1U3VTU29YU2xLenJ2bHRVSVNkbDdWNnRoOHhlV0ZPRGZMbUV3U3NPVmdF?oc=5"
   },
   {
-   "id": "evt-09f64f5ec7c8",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T14:09:46Z",
+   "id": "evt-325b594c6e4a",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T16:39:00Z",
    "event_type": "economic",
-   "severity": 4,
+   "severity": 3,
    "region": "Global",
-   "summary": "Analysts at Traders Union project WTI crude to break $85.50 per barrel, potentially reaching $87.50, indicating bullish oil market sentiment.",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY29vdVNVbXc4TUwtTVY3WW42c1VZT1ZSbzRrM25IMkY0VTMwMGxoMGQ5Q0U1T19xb1E2U2cycWpGWldGSm9GcVVmTVhFOXJCcXFMdDloc2hSX3hmTjNXU2FkZ1cyUElqZ01aWkY4anhsUHFDN19BS3I4cFRLcmhRZG05V2FTRXpLdEY0Z2RPb0hMTGxvaDI4?oc=5"
+   "summary": "Oil price rises today due to market factors.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pibzNJSDQxQm9BRmg4c2NJZ2VMb1FpeldLZkE5ZFEwei1ZemNEcXIzMkVqdWVQakdzWlVmNlpUR19sa1R2YUtCTEFtZk1HU0tGb3hJck4wZVNVOXZMQ25nN0Fmamd6S1ZVTDltUDdxNXJ2Y3VmN2FXdUxiTExxbHF4T21Mc0p2ZEx1NWVCYkVvc3Ix?oc=5"
   },
   {
-   "id": "evt-9b78297dd436",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T00:02:34Z",
-   "event_type": "geopolitical",
+   "id": "evt-e18fb8328833",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T15:41:32Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Netflix reported no turnaround in subscriber growth, indicating continued revenue pressure.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzhvZzdEalYyLXNXWWlFSlgxbXVpN3Y3bno2ZFNSaDl1T1JTVVd1N1dyYmdoRDRTZ3pMOVR3N0VuQ2lvS1JUV2h0c1BDSEo4MHJsaVp6T3VwU2lDeVp6VHc3RUQ1M1RTU1FkNi1XbEw3aDhjRUs1M3EwbmhJczFvVWF5UzZqQXRwWVZ5ckE1bw?oc=5"
+  },
+  {
+   "id": "evt-f199db59a702",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T22:34:52Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Global",
+   "summary": "SMU reports higher steel price ranges as tight supply meets strong demand.",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qcEZMYlpVTkpxeHNkY0RiOUtzNzFIUnVPRFJJQ3pjUS1HeXExY2JUUkhoTFdlSWFjZjhHdU9NV3J1LXBTbmx0TjdfNWJqelZyT1Bham4wMUxLVk1uclpDeTRn?oc=5"
+  },
+  {
+   "id": "evt-1764b887fa20",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T14:06:49Z",
+   "event_type": "political",
    "severity": 4,
-   "region": "Middle East",
-   "summary": "Israel's cabinet approved the first contingent of a US-backed International Stabilization Force to enter Gaza as a pilot to disarm Hamas.",
-   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+   "region": "US",
+   "summary": "California files a lawsuit against Berkshire Hathaway subsidiaries alleging widespread gasoline price manipulation.",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM3c2WHQ1cHlvMW5UQ29fbVVFR3EzRHI0SHFWekpvMWN6UWZ5dzdQUTE3R3BCMVhMcHV5UHkwTG5kT3JSNElzQk5OdzFabnB1ckpsNUpEZHI1U1JNVkRQT0FqS1Q4Wm9kYWxDX0t5ZElYMkxxSUk0VFgwRXJnTmE3TU9HZFh4UUtNWUFlNG94LWo5enpndDJyUVBlWFYzZjNkZ2FIcVJPYUtTSnkyc1BpazRsNVRsQTJ6R2FSbXhIRHJuTXM?oc=5"
   },
   {
-   "id": "evt-0abe75e803c6",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T11:13:56Z",
+   "id": "evt-01c89d092b15",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T07:35:28Z",
    "event_type": "economic",
    "severity": 2,
-   "region": "Global",
-   "summary": "Silver prices remain bearish despite a 64% decline, with forecasts predicting continued weakness.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnFqU0dUaE1BTHZsUVRWZnVmMVM4UlRxRndVTFdFMHVmOWRaVVpCdkFFX3NMR0Znd21EWmprSUUtRHo0dWp1ZjY3VG5uUkhaM2NnSVJZR0djdzRjbTJyMUlNdFNfYUhvalhPbTZMeVdNa25TcXRGbWwwUE1hMTdCbnFDM2tMbXJWdHdjZHF0MnE3VjFfYVhXZlQ5Znp5Y3o3aG5FeThCN1V1eU1kTkJDVEU2aVZHdm8?oc=5"
+   "region": "US",
+   "summary": "Chevron reports record war profits, but market already priced in.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaEg2LXc5QzNCWVRzMV9Zb2xHNTh2SF9PaE9uLWIxVlhnTmdFREZtSUxOWHhTelo3cDI1QkpTSFlmbmRVSXNYOW4ySVp0RXJXZnJ6aHlkQWZLRDhVdWFDUTlIUUZGWEk0VnpTbEkzZVQzSkk3c195UFRhRDFOeURhbFFFdVNsQ3g0SFFVRXJ0WXV6bG14RG82SE5FLXRWb2xBQzBrZGxUY0xuUQ?oc=5"
   },
   {
-   "id": "evt-43f2465157a1",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T11:41:34Z",
+   "id": "evt-9f0b70689d75",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T01:27:51Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Global",
+   "summary": "Gold prices fell for a third month as dollar strength and rate‑hike bets weighed on demand.",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUxNY3Utc2N0Z1NaSnUzM2Z1czRkSkRiM29KT1RHSHE5WHE2UmZOa1YzUUdTRkhWc1dKUXdGbE5lR21PbUFSX2tQcWJ3QzMxWm15ZUpvSmdKNDhFYk04aU5ZMU42WXd1QnoyZDBmMmVncUtnSzN2VlVyQmktcTJHam5mYU5lZEFIQmZtT1RVTXpOUFpwdWN2SVIyM0NXb0k1YnpBdm13?oc=5"
+  },
+  {
+   "id": "evt-f0c0e354bf58",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T17:23:13Z",
+   "event_type": "economic",
+   "severity": 4,
+   "region": "Global",
+   "summary": "UBS cuts year‑end gold price forecast to $4,250/oz after a disappointing year.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGQxNHo5TnpSVERDa0sxNlduUnR0RUN0ZnNlaVN5dTBORi1ybzFQa2o5VHo5TDlUNzR2dnRrb2VnamdjcUFXS2pQVlA2Zkt1RXVpdjgtOVUxZzMwak1fQkt5bS1EdDhTLUZYQzVBVUpUeEtlNFlJN091NjdmSkdoTkY1QXhCQVVfT0xkUXF4QzhEbjdYdlJ3VHdYVTZZcWlpRWRJc3NkOGhWaW91RHdTdjJFY251NklH?oc=5"
+  },
+  {
+   "id": "evt-47a9cae1b6f9",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T23:00:00Z",
+   "event_type": "economic",
+   "severity": 2,
+   "region": "US",
+   "summary": "ExxonMobil issues 2027 guidance and confirms 2030 plans.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODgwQ1lpM1ZtTVF1NFlQWGJvczNXejB0UDNIS0pIVm1kRjdZZkY0RWVib0lpSzh6ZW52enIzX3JEUVVpVFNkMUZURk9NLVJfUFpiLWZaRXZxMVJzMEI4aXV3Q2Y1ZXFlUm5nUU9USlVFdEtmbnd6bWlSRmxjMzcwbTBKdEN3WlhkWDR0b1dVa2pZQjdJSHg4bXV5RzhJakxYLXc?oc=5"
+  },
+  {
+   "id": "evt-d415253b082f",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T22:37:56Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Global",
+   "summary": "Microsoft Outlook outage could cost up to $500 million in lost revenue, according to an executive.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn0gGHAUFVX3lxTE90d1h1clM0bGp1UzM5djZjRXRaYVB2WGlJMU1fbHh4NnVzNS1VQXU5TnRwenBrMWFLVkJQbTRqbDR0Vm5fWURKQWRXaUhsNlpKaVJtY3RmajNkRmRydkRkUG44dm1La29CVThDZFIzd014WG55ZWtEdlRLV1J4Y1Y5ajlkdGpUaw?oc=5"
+  },
+  {
+   "id": "evt-c7c3c6ffe5d1",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T15:59:00Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Amazon plans to borrow $13B to fund AI spending.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVF9ZWEhfR0dEbU9qYTZPVUNEQ1g3Vk5wbElJN2wtd1E4QzhUQVIwSVFKMnJza0xza3l6TFAxbGJKd1JGSjU2WnFkMmhHWWFuTXd0eEZhM0YtV2kyckFaZDNhbTk3VFc5SU1CM2VoUkhGQlhSaW0xTkVreUFMVkFQcHpuUmNJS1k?oc=5"
+  },
+  {
+   "id": "evt-76631236dcb0",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T18:48:56Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Amazon shares recovered after its AWS keynote unveiled a new AI model and custom chip, easing recent stock losses.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONl9GamxoVDQxYlpYcDcwM2lEemFWRmFmZFRuVklHNEhsM2loZ08wSGo5WFBLZURtV2JPRnR1b1ptLUR2TEg5UFQ3X3FvdnFOcTd5dVBvcUZFOG43RFJaY1BKNERaSDFRSlhvcjlMNC1PaEdvUFhKOEttYUpJNklBVVVpSWVVQThYS2JXdkJjUnlnWUxaWkxfNVV2bTlqU1BnUG1YcWhFcWotbktKZ0dkZURKWUF2TWtuWXZLMXg5bEdjZUJlcW5XWTIzbkJiNEp3bDUxam11TQ?oc=5"
+  },
+  {
+   "id": "evt-6a16cda082d9",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T22:05:15Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "US stocks fell after lawmaker criticism of Nvidia CEO Jensen Huang.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5"
+  },
+  {
+   "id": "evt-2f5e4168f3a4",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T17:18:26Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Trefis analysis suggests ExxonMobil’s growth may already be underway.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2UtNUc3R2lqNjROcWJDRTNqNVZMVjRod2dCWjNuQXdyNkV2elNUUlJBeDJnQ2V5YlRzYU5vX0w4cUNvR2FnR0tPeVFDLTN2UDhnUDZPRGxmTjJ6ZmNGeGdZR2lYZHFfODlsR2VYQnM1RExfU084aHRxamRrcmsxTmlhaHlBVnVGMzAtTUM2UTBfOGoydUk5OVhlRURGdURYRkR4NXp5OWZPVXJtVXg0?oc=5"
+  },
+  {
+   "id": "evt-4df7598b222d",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T16:15:00Z",
+   "event_type": "military",
+   "severity": 4,
+   "region": "Middle East",
+   "summary": "Oil markets uneasy as tanker attacks threaten supply routes.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmdXNk5wNUZJYWVhb0lkM1pfa1N0M2hJOHpUSG9lZXQyUWpUQkx6bDVxUkdqdXl4VFZQSTRFWHh1OFVxZy1INDBobU1TUzB4UGJnTWltN3VHeGpzU2kwX2FFalR0eGxTZVBvTklldHNnOWVTNmNwUjZpN2d4aVRmMkNZU2U1R2dvNmFWMUxlX2xpa2JFNWpETWdJelZEREZYRnNqRllnZmJGdGZOVUtR0gG0AUFVX3lxTE1wTUhXeXpoZlNOLVRYZzFKRXNWUmFnTGt0T2ZaZWdEbk0tRzV0dDN4YWQ2aUdyWGU4M05IQ1Z2TUdNZWw0b3M2VWtTbUlnQnpyRVlOZURVZGUzWjBMTk5VUTRyb1o2bk5rTE9aM2s4QUkyY0ZtRDQ3Y250NFl2bGY1dnlEYVlmaURNbEF6NUFBcXJ2ZUhRaTZtZTlTOUFnUUVibzFBVVZMcTJrX3U3eDE1WENDNQ?oc=5"
+  },
+  {
+   "id": "evt-c675fc409064",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T07:10:03Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Madagascar",
+   "summary": "Record gold demand fuels boom in illegal mines in Madagascar, raising TB risk.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZllOWTlTWC1VVWlISmw1Ul9FOWRLNC1IWU9qOURVS05KN190amJQUTlvM0JvZWl3Z0FIRUhXM0JiZ2ZvQUYzZmRfMHZXdEt3UHlPVGFBTzZEX3NiZFJCYlNFWlRtdld6U1dtaGpHWVdYMWs3OWtDRW1tRXExSzZ5QWxOX3NKWEpIVklDdDhUNDRDYy1vYTVrUENhNFdlVXJpOHMzMVFlRmRHMU5ZZGlUVi0wQVRCZ0RSLTlMNV9ZODhQMU54emREbEUxWHp5ZEpSOHY4?oc=5"
+  },
+  {
+   "id": "evt-7a8fd5aa946c",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T19:28:28Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "New England natural gas prices surged in volatility as pipeline capacity tightened, raising concerns of supply bottlenecks.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdk1YU19CTW5sd21Wb1Ixb3B5QVFIb1phY3p4alJ2UkJ1RXVPa0FVWlYyUFVBUHRZNWZVVk84ZFJIWmJONjZ2a3dUY2l5X05peHl6N0Z6TmdqazFQUGY5dFlfZVZBRVZvbVBmYXpqNUZuNnJuTzRSSk5LOXM3bFV4ZzdWOTkzRV9RWUhsY05POF9YMHRFaHhSOEFlaHNGdU5OMnJOZGlZa0xsMWVPdERETmFaTU9pOEU?oc=5"
+  },
+  {
+   "id": "evt-e3a82519131f",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T14:19:52Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Global",
+   "summary": "FXEmpire predicts rising crude oil supply may curb the recovery in Brent prices.",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWptaTVXRnFBWVRGM2pfUnBfbGlLdGh4cUNGQ1pCYWlxXzVMU01KZjVmUUZKUlZUR2NhVmMwTlc2akZQWkVweVIxNzlSS21CUUc5Z0RucGVpS2gwdC1NY3VhNkNHQTV2NTVhZEtsc2NMZVJDelNHTUdTS21FUE0yQUlpMW1wbk5UMWFha3JEcXA2N215QTU5OUt3ZTVYVlFDdWZwRjc1bVI0RWNDVFdmT2lZeTY?oc=5"
+  },
+  {
+   "id": "evt-825fef4e3f30",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T01:24:00Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Dow futures rose on gains in Anthropic, SpaceX, Tesla and Nvidia, with Nvidia CEO set to testify.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5"
+  },
+  {
+   "id": "evt-cd241fc1cbfc",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T17:16:00Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Trefis analysis raises concerns about Home Depot’s future performance.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2xQa3pjdTN5dExpR2N5RzFxdTVhNFRwU3hWb0UwLW1yNUNNQ2hxQTY4OW1FNFNVeEtEeGUxZmtrZE9iSmtHY0xIUWg5bDJIYTRQMHNmcV85ZEJTQ0RndXZsNWxJYkVWMmhxbmF6cXpRMjVXcnJxRmlHUFRsZ2lwT2VIOFJGRWszQmt4eGNyS2xsQjZQTC1tWXVhUEllZFZkVm1Id2lQcw?oc=5"
+  },
+  {
+   "id": "evt-533cf1cc9fab",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T15:20:39Z",
+   "event_type": "economic",
+   "severity": 4,
+   "region": "US",
+   "summary": "Murray Steel Buildings said developer demand for cold‑formed steel rentals is rising as structural steel prices have jumped nearly 20%.",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxON3NZS05wTlFiSmxSQzA1dEFnWFUwOEJHMjVvZFY3Q3JQZDEwc1czYjRHMFRITU5LYnV5MmJIRjlzNDRvQTFrX2NGQURoNmRxLXdOd01aVHlUQ04wNVgtaTQ3MVJkWi1UMlVocVRnMVJLc1o0VWFWMk9Zell4VXNuRWRqenpORWNIXy1yMzdyRjFYaGJFOU44X2xSOVlscXJEeC11MFNXODk1c01rdlN0Y2pmY3VOb2lEckdMR0h0Uy1paEwxUVEtdnRRMUVWZTBRWFJPUmQ5d2dIUTlBYlIyaEV0dXhSaHlpRzR5d2NSWDdfMGdLUy1JREljLU0zUmZBOUZYTXhfRHRXQ0FZVHJDRS1mWTRCcUJoTjI2YTdzcw?oc=5"
+  },
+  {
+   "id": "evt-e1d35f3fabeb",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T09:06:02Z",
+   "event_type": "political",
+   "severity": 2,
+   "region": "US",
+   "summary": "Trump's investment team sold Home Depot shares and bought Nvidia shares on four separate occasions.",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUxubEtZZUx4YjZYVGFwRmpoTFB3bmVnS3ZEWHRKckZwWnNtczdTa2lmS0h0a3Q4bzN3LWRRajBnTDZCRFhQd0FDRWE5OXpfZGZHeGU5NkZqNFZ3Vk9lTlFuQlVTOW5QYTBCeUN6bTRpWXJUZ0pFMXF4bVZKRUVaWXVpdFAyOW5DNmF0SDRsblNUME1yZ0hPYWtEM2JNOW1DVDh0TTJqak5pZU55enVaR0EybnQ4bExiR1VTSkVkQ1pJeDJySmVhZzJyYmNpNTVwUDcyREd0UjhCUEE?oc=5"
+  },
+  {
+   "id": "evt-63839c21d680",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T21:02:05Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Global",
+   "summary": "Gold price rebound faces a test of investor faith.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRzNUZFZFenh1X21JSlI5cHNIdnVrcnN5V1YyR2xINFV2dEFldGhfWXc2WGNNTXA3eExLbmp2VndRRV9xcUl0MHZXZkl5cS1xWnBNdFNZVzNCMFJ6UjJhVGdWcWtSTEZVOFpQSV9sYWNJaXFUYUs3VmVpdkVQZw?oc=5"
+  },
+  {
+   "id": "evt-a8a51475f406",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T01:41:08Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Global",
+   "summary": "WTI crude oil futures fell to just under $82 per barrel amid rising supply.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1VpOHRINEtpUk9RUndrazNMNVZEM0tRZ1hfejlNdmQxQlVPS0xnOEZXR3huOWF0YVgwY2s2Z29kRllsdkxncEExQS1leFptek1Kb3pMMkhqSG1xTGw5dHNYeHBqcU9KNlp4czlBSTEydjBOMkc2cDhVNldPdFRBWDEtQ3h0U2hnSkhNTnd3?oc=5"
+  },
+  {
+   "id": "evt-0ad1b6a36409",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T04:14:15Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Apple COO sold $38.8 million of shares.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbUxoUkRSa2twdTBfTFY4WjRsSHBiOG5HNVMzaDVMWjVfRUJhTVZCNTBGVVJaSDRaUUE0RXFiYzBIUXFldm44emFvZ3FGb1lWWWZwWlMxOFVOQ0ZuSEFaWWN1ZTFYaFNCRnVESVRYZEQ2OC1Pb21OVTh2dlVWMGQ1dVBrLW5PSGdVei0yaVZZekpqbHVG?oc=5"
+  },
+  {
+   "id": "evt-b4192656bcd5",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T20:42:16Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "US gasoline prices fell below $3.50, first drop since early Iran war.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalY3dWlqbGlnOWlidzlUSy02Ym1BaV81VmNJVERCTnJxVmMySVhIQllGMDd3RS1TbDc4TTJ3di1zeGdLcV9Jb09uazJLWmc5OEVwQzVZMHZncTZIaHVaaTJ1MmNUNjR1R2tpY3lfMWtLblR0THcxUVlVWnl4X2R5UUh4c2ctTVh6WldvQzZfWQ?oc=5"
+  },
+  {
+   "id": "evt-ffb0dcb24bc9",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T17:10:00Z",
+   "event_type": "economic",
+   "severity": 4,
+   "region": "Global",
+   "summary": "Copper prices hit worst monthly performance since 2011.",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IbTN0MWNYT3NrWGw0Rk9HaF9Sd0oyb3NCSHZKa3JfQ2xHX3JSMDJQVXJDX0ZrejVqR2JWYUxQTGN1XzdmYU5lTTF1UHVDYW53aVFYT0M5Z204QmI1clhYNVRiOU1ZU3M?oc=5"
+  },
+  {
+   "id": "evt-d7ee5315f37a",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T20:09:57Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "US lithium carbonate prices fell in November as cautious battery procurement dampened demand.",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS2RxQWFzOFQ5dWdlUmxnU0VYbGVCTW9uc1BNR1htZXJsSGlaS2R5c2hxYlZCbWhwUnQ4RERFNDdSX0pobUlmdlZ4UURNMG80NFRuNHQ0Wml3OUpxYndZdThPbFIxdkVCOFBTZ1hnbzYzcGc5WHJWeUNia0szaDBHb3BMaFhkM1paWlg5YS1jT090dWwwWTFyMjJNZ1d0b0NYbXplYklrUzlVRVhkeFJIQ1lKQXhSTnRVbWc?oc=5"
+  },
+  {
+   "id": "evt-b6f939ac7977",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T14:38:10Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "North America",
+   "summary": "FXEmpire forecasts that warmer weather could reduce natural gas demand, threatening the recent price rally.",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2Vfc2hqMUgwc2VybjJwTnEzRkc1b0U4SEhoWmhPbC1SSVZTVkFzZmR4NEpIa1k4SFZ3ajVnYmZ1Z1UyUmk5VTBoRHZTRF9RSHlrcW02RXRRTVVjcmFjZlp0SV9Hb0xyajA0TzVZX3FGenM3Y0VHWTNSNzVVZDVTM081YkpoS1JjSEpXOHNyQzBVVE1ZZEFzdHZPeGU1MU51ZjFTZzZyYk1BV1IwMFlKNzNn?oc=5"
+  },
+  {
+   "id": "evt-1ceac39c0dfc",
+   "date": "2026-12-01",
+   "dt": "2026-12-01T16:14:20Z",
+   "event_type": "economic",
+   "severity": 2,
+   "region": "US",
+   "summary": "Analysis suggests JNJ stock undervalued by 42% after $850M investment.",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV2UwNnFHRnFFOFhrWGpDM0RWeEN1LUttb2VDLUlVcWxPNkIzVmo0UE5sT1BWdFVPaENFY0tjSHlHX1VkVUEyZGhRUndORUhjQ1ZIU1Z1TGFTTjNzbkw4WF9MTnZYSi1oYW56LUw0NmRaN21HQzc1a2lSMXpSTldBelJCYjBkYThmdEhfcEs0c1FLOGZFTDNYb0JBRHcxV1pIckR6eWVzOF9QdlY4YzdabjdSVjZvSEdiY3lBYTRRei1KM2txcUxoWkxvRlNuZ3E5UXhIbV9OYno3NHQ2UXBJ0gHkAUFVX3lxTE9zV0RHQUdWUkxBM1dZUE1pYTVwZGp3NXl1eWg4eE1wSDh2MW5JQ3Z1cTBaRVhiRWllNzVzNjY4XzNVYnZ5N3ZlQ3BFamd0Tzd0NlMtMFE3UkxISEdQdUNyRUxwRjhBNzVMamV4OVRtZWFWWDRpOGdQbDBtdFBxZXhwVlRmOW4zNUs1b2s3SXRVSU9LX0JkeEhUbzZlSkJWcDNnaGlobWtzR1BxaXJTRmhxN29ja0o4SVpkZm40QnN4bFZaOG0wVTlXOXJ1YzlNanlacjVUclJ2RDVmcjE0M2RkcWlOVQ?oc=5"
+  },
+  {
+   "id": "evt-969acabacaeb",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T06:51:07Z",
+   "event_type": "political",
+   "severity": 3,
+   "region": "Middle East",
+   "summary": "Baghdad and Erbil signed an agreement covering three of four long‑standing disputes, with a joint committee to oversee implementation.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss"
+  },
+  {
+   "id": "evt-e763c06e61a5",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T07:09:19Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "US",
+   "summary": "Analysts say Chevron's stock may be 42% undervalued after the company posted record Q3 earnings.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUZZLVVjVVV6aUIzVldSWUdnTXUwZVVFaDIzZXpsRzFJeHZmX1kxdnBOcWI2XzB1alYtOUxSQTRvRGxEb19yaFJVLVRpWnZfXzVyV3piWWxKWFg2OFQyajYyaTB1dUtLTThwME1rRnhxUm9ETUpGRXYySlY1QXBiaEE1MzFHeFJsZkxkWUg5cnViWFBtODh5akJPNXdHNFhaemcteFNVRy1WVXo1REFOTGlXMXM2Y281N21rWW930gHDAUFVX3lxTE4zN0N1cUZuWXZ2b2tqbWZZcVZZU0tTM1dpbnNNSWxsZ0VoUGgtV2pCUXJ3NkU3Q1RUeDhjMjNjaVFzTm9COTNGZVlNckYtWE1xWk8wWFZXWXlqRFZFQ2VmVHdzWlJpUUU2c0w5LXFXSldEMTJVVzNoTUNRLWlIT3VrUF9lc05uMlFaOF9CTDRmVzNHel9pUW43cW9lc1dod2t5dWN1UV9zRV9EVjVuVndSdk9LZmx5ejlZQ19iOGJnOFdlTQ?oc=5"
+  },
+  {
+   "id": "evt-14b0e51443e9",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T04:36:14Z",
    "event_type": "political",
    "severity": 3,
    "region": "US",
-   "summary": "Visa restrictions slow Boeing jet negotiations with foreign airlines, affecting the company's sales prospects.",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1dWRXBDUVJyc2YzUGJvSXFJRjB3QjN5c2FNVkNUWjl3T2NtLWx0cV95VmRNd004MnRERVhlM0JWQzkzNmtDd21GM1Z6QjlucXBTN3I0S0tnbXFYcEZxM3JjX1Nvd1J0NFBaTWJwN01xa1NMZXkydWV4a184Wks2c1NKVHlwWDNTNVR1Q3FYcEJEdmVtYjlDUUlFRncxMW9RMW8xWU9wdENUVGNudFJhT1Z0Y1g3T1liZHl6WGxNeW8yTDg2OWVrcmdFdUI?oc=5"
+   "summary": "Nvidia CEO Jensen Huang grilled by US lawmakers in an 11‑hour closed‑door session.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss"
   },
   {
-   "id": "evt-1bd39c3540f4",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T13:07:16Z",
-   "event_type": "other",
-   "severity": 2,
-   "region": "US",
-   "summary": "Tesla shares rise after SpaceX merger details revealed.",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjlqUm8xZUdQdWxvQVpoZWxwNi1ndEdheG9ERjM4ZWg4eF95dHRzWlNPYVNSODROam0tNXFoaUdMSExBdHpPZmpXWTZRUVZMUjBDcTZfSDNPZnRaR01QX3l1VGFXX1dIbUtrMFlKV0l0TEhCYkdRUWJoUmlUT2NXTWQ0dE5uRlhMUmRDYWF6dU9pdEcxZUhBb2xaTQ?oc=5"
-  },
-  {
-   "id": "evt-61b42dab3ef9",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T12:41:07Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "US",
-   "summary": "Analysts assess whether Netflix can maintain double‑digit subscriber growth, a key factor for its revenue outlook.",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLUVYem9jaGdOQ1NHWkV6NFFiMjhySFdEdldBZEpOcWtMOFpnenNGT2ZnYVhTSTZsYXYzbjcyZ21VanNuaVpTQUdNRHJoNE4yMWdZdHlsR3h4aFl4QXIyN1B5VzRCSVB1VUp1LWMzZDc2TUNYNTBHN1JfaWk5N3NXbko1Z0JvdVJKWkltcXRiMVEzOUpJQlFWZjBCNXZmZTdvdTB3SjVrcTMxbGM?oc=5"
-  },
-  {
-   "id": "evt-9bd31accbafd",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T11:57:00Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "Global",
-   "summary": "Lithium price volatility noted, with four stocks highlighted as having long‑term potential.",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVm1sMlF6MkVPV09KTlNHYXpGR3VqU2ItRUJ5VEw5VnF1cmZJRkhZMVdhak9GUnc1WHlDemZUM3NmWkVYQWY4dTNvM001WUJmaXVoY285Tl9OWGUwS2hOOU1sZE9EeGtYNmE1ZlRIdVc2RGpXN2gwSW0zTUpTczgwUkJkV0hSRkFmSEV0c0FOT2RraUQ1eWNaQmxiYW5TejVjNG1INDJUYVpxRWVtVlYzMTFTTmk?oc=5"
-  },
-  {
-   "id": "evt-1b99827de016",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T10:14:45Z",
+   "id": "evt-2cec376c07cc",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:41:15Z",
    "event_type": "economic",
    "severity": 3,
-   "region": "Europe",
-   "summary": "European steel coil and green steel prices rose in November 2026 as manufacturers restocked inventories.",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFduNE5jd0J2b2MxMkt3UWo3MWZDZllLZnNUODdvUUUtRHBrRjU1TkFkWndKOFN6UUJBLVRSUUZDS0YzSVJ2dllzQ3lXR1FQZTA2ZnoyeWxHWU5WdTNrMGV4QkthTDhDT2JVeFJNZy0wSXl2U0lMZy1xcmNzX0lyanhyaExud0I5REtMYWxGNldUR1ptUVN0QlFNS1F4S3dHWGVucnpCeThVNU9uMTdN?oc=5"
+   "region": "Canada",
+   "summary": "Purecore, a partner of Skyharbour, announced targeted uranium exploration in the Athabasca Basin, aiming to assess resources for future mining.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdEhLWHBPSG5keDZ4YlNSMmI2MGU0ZHNHaGxpV0REZVZzc3NuazZXa040R1lsWHFnRDFvVENhQ2J2eWd1bkZ0eEVYVEQ1LTFjM1lkVHVPZm5CTFhjMWQ3eEoybkZudUFuTzVDeWRYZ2hIYXhnQUdxVklXejVLRUlYaDVfaUQwb0NURVpyQ21UUDhmWGdHVzZiajk3R2dKN1djS1d2Ql9NZEZ4cjdfZHNBM2hxeTNLUmgxTkthSklVYk5HRmgzSzRabVVzRjlsZkwwcFc5OE15UmxnMnp2dmVTTm16U3lmRFRfX0hYaFBQVQ?oc=5"
   },
   {
-   "id": "evt-4556b709609a",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T10:31:00Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "Global",
-   "summary": "Aluminum scrap and A00 aluminum price spread narrowed, indicating short‑term consolidation in the market.",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQUXRXT3Fxbk5LZ3ByandDS3RiRXhZWWdNdTFJTkNJZjdGV1F4SC1mMmhtT3lpbWJodnVqcThnRHZXLWVvTUNibjFVUUthMXc3R2Jxc3FvSDBqQUpyQ1QxOURZbW9FWUhKN196UU94VE8yRW1ZRlNwM0NhQkRXWG14eDlNY0d6UkxPVUNzT0MxYmtNbFZmNW56ck5PYnZmS3JqNWhzb25qWVltVjJpaWRhQ29sbnJOV2J3WE43aFRmTDRULUVCSHEydkV1RDFCTnNfYlg3TmZ6YzN0NXg2TDdDcmNnRFRQTnVUOVpfRUNGbVgwazhSSmNlSkdoUVM4cVp0WDFHeUdKWlR6enUyMkpSOWpTci1oZXpWSktNaEYwcmlrT2VfRnlmd1RKc0NCLXpDQXFQeGMyTTMyaWp2R0F1X3pzczE?oc=5"
-  },
-  {
-   "id": "evt-f11d218af471",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T07:45:57Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "Procter & Gamble receives a rating upgrade from TD Cowen amid turnaround signs.",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUN6R040bmNlMkdRenVBSktxSU93NkE5X1VhWjdfUnd0RmtHaVd6TXplbTYxSlNoMHhiWjlGa0ZXR1E0cVA1d2V2YVFSTjR0SEIwR0Rhc3pEbnFCeVhHOHAySHJuV1BSc3hWcGZyOC00SE9KbzQ3eUdMQlY5Y2tFdHA4RkdHMXc3TXp3WnBPMGVDYzNMVEpodnRaWFhHWG9WZjNFbnFVMXM2RmdMSXozSHBFck9yVWhBNmtLRjhrSnljcU01QVU0Tg?oc=5"
-  },
-  {
-   "id": "evt-f4996f9c74eb",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T23:51:41Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "US stock market closed higher, led by Alphabet and other AI stocks.",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5"
-  },
-  {
-   "id": "evt-aa216cdb6834",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T17:58:34Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "US",
-   "summary": "Walmart shares fall amid market concerns.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc1pTanBWcjNSd3o1TmFkMHV1U1N1SlBXZUdNM2pPVVBOWlltTU82VWRyTTFWWXl1Nk5mMGp1NFZXb0tpSWxUTVJWZjFma0FaakMtaHBfTkNCUWlsWDhJY0RqVDVmRHFsVWtFaDZzbkhMTTlQU0VEWU1qN28zQXpGWXdGVHQ1NVhWTy1aa1VXb1JweXY5bUxwZTZWZ2h0bXdV?oc=5"
-  },
-  {
-   "id": "evt-ba7fc06fbdc5",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T14:59:49Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "Meta Platforms placed its Class C dividend on hold, halting payouts to shareholders.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW9TWmZrYWFDRzhiMFlSalR6YnlFekhNQ2FlSXExUFNMak5uWlZ0OUpWMmFwQThvR1M4VWFEcTN5Wk1hUmI4Rk44cU1UU2xQWDExQ1BjMHdnNkdOcWpScWVqT2hwTzRDazVNY3M0bzB0aGlTNlRCVlQyYzQwMHpuMTItdXl4MmxDcS1Zek9WUkhBZXhjeTlmSFRHNVlZWXRa?oc=5"
-  },
-  {
-   "id": "evt-22b6c492d31b",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T00:00:00Z",
-   "event_type": "geopolitical",
-   "severity": 3,
-   "region": "Middle East",
-   "summary": "A senior Houthi official said a peace proposal for the region has been sent to Oman for mediation with Saudi Arabia.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
-  },
-  {
-   "id": "evt-e6dde80abbe6",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T18:59:12Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "Global",
-   "summary": "Standard Chartered analysts say strong US economic data and a stock rally will pressure gold prices short‑term, while fiscal concerns and sovereign buying support the longer‑term outlook.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1l4TnNsVk10RWFsUFVYc0d5eG9nLXZDRVExejg1ZzlPOFJkX3BTRG5qY3RNODlBZHdFcmlzOW92cGZJbkFLVFU0SXBGWnFpQW9QVG05YlppXzRDeEdjMzE0RW54SDZ1WHpxak9lU05TS0xmSzJXZlVIOGNuMVZ0UmVWOVp5a2lqaXBxZEJ5OF9Db2Y4WHNIeFFRc3liYmhmUlFBWThwZU1Vb1ZBTk8wQVpvODBQMXc?oc=5"
-  },
-  {
-   "id": "evt-69207972c893",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T17:16:46Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "US",
-   "summary": "Google shares rise amid a plan to make Search a 'personal knowledge agent'.",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5xcUZvSTh6OXJjX0V5VEU0RWxRNUI0bG1JcXM0YlVJckpESy1JU0VEd1VzTm44TmtsUEp3ckM3UGJ3VXNuNjFQbE9aX01ZOElreWNOUDByUUVjRHFlN1UwQUlWOUhwZE9ZUzJCUDJONENiczdDLUNhbGU1aTlSVEFTNHNEMlJSSjk2eFdIbHJsNE95OHc3TmxSVlA1czNLOFZVWGRvSlJCd09BSUFnTnJGTG0tQW9Xdjl6ZDZrZzhPa3ljaVNGLXhB?oc=5"
-  },
-  {
-   "id": "evt-a9d09487ce07",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T13:07:30Z",
-   "event_type": "other",
-   "severity": 2,
-   "region": "US",
-   "summary": "Analyst upgrades P&G shares, bullish stance, top 5 upgrades announced.",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQnBqYkZJaFdpeG9nN3Q2eWpjSkR0YUR5TnR1Mk1kYXhabzR5QkFucW51V1dNa0JVa3REUHFZQkp3TmlZbmJSYmN2dGJidFhzbXBxTVQ5bGVTRl9kSmh2a0pMYUtvVUIwOVdOYWsyRVIxUXJpNXJYOFVOcjM2RDNLM2JXdkR5MkxCSUlFbmk1NDJVUVU5M1Rjck9XX0d5NC1iTW1JWHNpNVZiR3o5bHhVRnZtRUE4OXktT2c?oc=5"
-  },
-  {
-   "id": "evt-6e119540151f",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T12:24:23Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "US",
-   "summary": "RBC kept its price target for Johnson & Johnson at $280 ahead of an upcoming earnings review.",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUlSTTVqbWoxZ2dNR2dfazBpamp2MlBfRmRValJtRVRNY3U4b0s2OTFsbXU0SHJmT08zSnpaUElSOWdjUjFVcm1idTZ1UEtWUTBGcEJ2bU03VnRabFJXcWdhSEFXcUw2SjBnSEw1dXVlN2xKM09ueEI1UGFISmV1UEJwYVl0S1ZmY0I3Y0ZrdnZkX3FVWl8wdy1KSE9SamJRNVh3NmtjeFlObngtUGtjajJfeGVuQ09GVlF5WjB0dnUxOFRCODE0?oc=5"
-  },
-  {
-   "id": "evt-3183b40a5ab6",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T03:39:55Z",
-   "event_type": "geopolitical",
-   "severity": 3,
-   "region": "Middle East",
-   "summary": "WTI crude oil prices rose to $83.00 per barrel amid Middle East tensions, raising supply disruption concerns.",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOE9manF3WTVSNzBvOVNUZGlEb1Naa21ib1Qxcy03VEM5RDNoMUhVY3huY3phRGEwMG9HemY1RUN0WFpteFh2eTBRa3NJNFZPVXRTUF9vQnNKYl80Nm13RnA5ekI2T0Q2SGZibzJpeTRKZU9fT3JWUFQtZDJUX2dwZjMzbzdCNi1iSHZhblVGb1l6WGZUa3NGZ0ZiZEpNT2FpWjc5eU9FcGhGaVViNkhEMHBkUmZGT19zdUZ3WHdRLXFaWnZ0TXVReWU2b0VHdG50T081clRQUDkwdWc?oc=5"
-  },
-  {
-   "id": "evt-68dd73dce1d7",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T17:45:54Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "US",
-   "summary": "Amazon shares rise after launching eero Enterprise Wi-Fi, boosting its networking portfolio.",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlZEcW40T1lQejVGTmtKVS1MV0hnUDNXeHRrMy1mNDNkOW5ZZFlUYjVEOFZid2U2MGhPMWtlRzhsa2x0M1BWYVdQamVWMHlHUGlhd2ZTQ3FERmZ6ZC1kSjBjYTRrdjNoSy1Ob1RaUENUOUhWYjY0NGhXaElJSUxWTF9PS2RibUg0OS1YeE9pZU5TS0VnTUE?oc=5"
-  },
-  {
-   "id": "evt-1b0e0cf482e8",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T17:41:00Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "US",
-   "summary": "Heating oil prices in Maine are falling, according to WABI.",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tQ1F6elJwcXV1eUpVTlVsaFJaY3BmR2I5TTJKWC1HYWtLRlVXc21vRGdKb2ZJblNUenlpWW5RbGJEUmdkOWJoUk5rT1BsUmhTVzk5T2FHSGJNLTJxc0tQYXlReTF1NC1VT1RLRzhEX2paQzFRTHBTbGFn0gGOAUFVX3lxTE4zajI5TDhDM0hqU1Jlbi14NF9yaGpKQlFiOFlLWVdaMi0xRmhrbDc0UV9Qdk03dmE1MW5kV3UwTjdmNDc0R21wSmRMbGM3MUg2NlUzY1pMd1I1NXpXWGFNUXpwWGx0WWZ3MGJHajR2MFpFQW9XbXhyWEVvUng5aWduTFl6NjRjZXc3Z1lwMFE?oc=5"
-  },
-  {
-   "id": "evt-3314e892e317",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T14:50:00Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "Walmart's earnings beat expectations, and its stock rose as market volatility boosted performance.",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTXNRQmhROU9yY0tzTzVKUlVhWHRWUTNKQzF5cVBhRUUzSjdOSWN2WkI5NllLVU1MWmpoRDZlWnI4MWdGMkZLQ3QwNnBQLXpjQWJNYXp3ODdZaTRjZFZXQ2FnSlFUb2hONm9vZTA5djg3clpQb3ZyN0tvWnV5Vm9oRENsb29HdG5vOU1RRzNjX2VlVDhmbWlvSQ?oc=5"
-  },
-  {
-   "id": "evt-e8e220bd476a",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T08:03:03Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "UK",
-   "summary": "UK energy price cap to rise 26% following industry demand for reform, per Energy Digital.",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc1BKVTl5MUpPVGNhcWJETHIwak1aSC14blNfVUxlTHRmTkZpcDZlallQeFU3cF9PLWM4WVppellIRlR3RGQydmJtaDh4aEYyZ3FvQmViNGtlUGtqbHlLS0JuUERBYXJ1VEVrNkYxYURFWldmMWdvNG9KUnpiVzZCVy1mMjBKZG9yb0EtZS15YTVQUQ?oc=5"
-  },
-  {
-   "id": "evt-32222ac98a72",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T06:17:19Z",
-   "event_type": "economic",
+   "id": "evt-2100db30883a",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T04:17:13Z",
+   "event_type": "military",
    "severity": 4,
-   "region": "Middle East",
-   "summary": "WTI crude rose above $83.50 as Middle East tensions persisted and OPEC+ postponed its 2027 production decision.",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN0d6TmtadXZnaml4NjB2cUxMbDg2WkhGZnBfMXZvVlNMcFNWLXptcU9oaVczWkFsRllLaXdrYndNRnlQNURQYXZPQXZCOVlveHJUeS1xeVhtYkpDdVhYUmVZRGt1aU1zU0ctc1E2MkZkZmV3YVFNSTFmUGtwa3o4T3RlVzlIa0pFRTBkNnVSRGh4SjR2cnBfMjFiYVViRVpQNmpMWVE0ZnR3SER6VHA2NjRnMTZ5ZTF1WGhjRWhnM05UeTk2Q2JITA?oc=5"
-  },
-  {
-   "id": "evt-c0c5b3dc13f2",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T22:10:16Z",
-   "event_type": "geopolitical",
-   "severity": 3,
    "region": "Asia",
-   "summary": "The US State Department warns that China's investment climate is deteriorating, citing recent regulatory decrees.",
-   "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
+   "summary": "Pentagon says China tested a new space‑based weapon, raising security concerns.",
+   "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "evt-7c69b8ad1462",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T18:03:33Z",
+   "id": "evt-4d7b9e890434",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T07:00:00Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "Europe",
+   "summary": "Yellow Cake PLC released its interim report, detailing its uranium mining operations and financial performance.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlRLaGZVWG9CTXZDbE5uQ19vdmdMeEQ0a0pTc1lNOWxpV0VsTzBUdm1UV0t0WWZrdDBwLThtdlI5RUJqXy1iWDg1dHhHcWFRSVBfS0RYYjRkSFAtdUFuampmdlpqZkk0a2JBYmhtS3ZId1JmOHkxamMxaktGODhLYjkxU043SXZuNFJwcWZPQTFoaFVrbWF2eWZ4Z0c2V0I1U1BjRXhXZ09mQUo4UUo4?oc=5"
+  },
+  {
+   "id": "evt-6e7fbea2b5af",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T08:00:00Z",
    "event_type": "economic",
    "severity": 2,
    "region": "US",
-   "summary": "Microsoft shares slip as market reacts to recent developments.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGV6cWk1ajRRS0NsQk9hX1I1TXU3c2hia3lkdmUwelQtdE5yeFJvZmtpMjI4bDJUaWwycFpvUlVvTnZIdnFVenpSUkRFRGtyQk4tNXppWkF1REFvSGF4SXo3b2FrUUNndnNBZG9za2xYUGNiNS1Kekh2cm4yOWZsUXBvOVVGNnk3VF9raA?oc=5"
+   "summary": "Home Depot reaffirms guidance and says it is expanding its Pro, AI, and delivery offerings.",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQkhsRUNxUzJxM0xpeWxXbWd0OHQwOVhXUUhOSU9hYlBvZkhwTThEa2JMdVNtbDVIcHNYdkx6dmFlZFhQZGlfQXNoOUpWTGxrdDlZa25ySUNsZjZwdXRQeW9KVHhjUmN0cUlKQ3QxRm9hVmRhXzJBcjR6OEpYZlpMZXRCOS1oanBMa3Y4aWxfRnQ1R212Q3dSQS1wTkxtSGFYYTVCdTNkYzVjM0tCM3pWMTAzei1QM2otMmlwVlFEYzJ3Z1VVTVBDdA?oc=5"
   },
   {
-   "id": "evt-8572c6308613",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T22:37:00Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "Global",
-   "summary": "St George Mining secured a binding rare‑earth offtake deal with US processor Phoenix Tailings, guaranteeing supply of its products.",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNODQ4cDhIQ01oYzRlUVg5S2hGdHFSZnotbWp0Smstby1namJ2anY3X2oyQkp6Qk1aMm9RZXNETExwdW9FN3RfaEhEOXZrTFNacWNiN0pWdTVZMG9PVlkzLXYtVmhiT3k1SGxRUzRPZXZtRksxT3FKZ2w2Z0FwYlhWUnJqNXhGc0NfYkxDdzVFMFFfN2NrdkxDb2hScTE5NXZPWGMzeENkRkNWMXNiN2V5cF9zelZMc2hLcExOcGlQS282M1dfblRVZmdzTER0TEEtYnFZcEd6TDFDWVRGM3UxMDJsNkVrc0M4QVNXaUFJUjFsbzV2enc?oc=5"
-  },
-  {
-   "id": "evt-df0b423a738e",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T07:59:55Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "JPMorgan receives a Buy rating and $390 target from Rothschild Redburn.",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjE4TExRWXB3dVNZZElGaDJCNWZRNVA1eGdDTVpueFZBUTNZVXM2T20yWGstSHdyYWFMc2JMcXZHaTZiNUhkMG9ZUWxndmZhZGxhaGMxOXRpOHJRTXRlNkhQQW90TjZ0djRZb25BRUUwX0pKempVb0w2cnNobV9tR0Fkemgxak1wVlhLUmhYZ2t2dnhpUEFYQlVfQlBrNElrR090YURXUF9NeDRMaHVycDV1c0FlemUxV3BzVGZpV3MtRjQ?oc=5"
-  },
-  {
-   "id": "evt-785dbfd220d9",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T06:59:02Z",
-   "event_type": "economic",
-   "severity": 4,
-   "region": "Europe",
-   "summary": "Nyrstar suspended operations at its Dutch zinc smelter, tightening supply and lifting LME zinc prices and galvanized steel costs.",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdWhGdVRBWVNSYng4RnA2VE9ZYjV0VUYtcHpPN2I5LWgwUVVNUEo1c1JIZGlMSmJETTlEcXdTbDlnOGthMFhCVXdnVFNrRXZ3UkdaOXh6YWVNSXg1RDVMb1RpS19nTGhuUjg2ME93NGV6aDZpQ2o4Vjc0d2RDQ2JaNVlxQWRSR1ZYSHRDQW5KNDZlUzF2cWlJekNUUFFmR2JBcWI3TEJKTUhnTnJ5bW5jeTFZcUpUOE0zY2lHUUpJYzQ?oc=5"
-  },
-  {
-   "id": "evt-c2ff0445c45d",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T13:00:55Z",
+   "id": "evt-4e3c18c379a0",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T04:49:26Z",
    "event_type": "other",
-   "severity": 2,
+   "severity": 3,
    "region": "US",
-   "summary": "JPMorgan shares trade at a premium amid valuation debate.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzJnbDZlZ1dacGlfcVY2VWM0dWxGRWRqVGhVbFh3MU03RWtPS0hrbUZxWDdQczBjbk1NaDZQbmtjWW9MU0FBd1JwNHNiRzZfN3R3VHdvOXlRanVFUElOTXhldkhlamRjUmZvN2RGMHU5VzYtQ05LU0pfWU1jOXF4Yl9iYkhnWnk4NzRITGc5dWszbzkwVkhBZ2F0cG41UXhoUlRqTQ?oc=5",
-   "similar_count": 1
+   "summary": "US businessman Warren Buffett dies at 96, ending a long career of successful investing.",
+   "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "evt-0279bd236718",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T15:35:00Z",
+   "id": "evt-8b12538002f4",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:09:02Z",
    "event_type": "economic",
-   "severity": 2,
-   "region": "North America",
-   "summary": "Cameco reports Q3 gross margin contract details, indicating potential recovery in uranium profitability.",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTmNfLUc2LUJsNHRRVkdaQmg2ajFNX3FSb2Utb2I0bDFncWZlcld1SGk0a0ZhSkpKMXJIVkp3X1RTVVRDTE9hcXM0SVFsVDF5V3V3Y3YxYmgtd3o5Ymh3RDVfNXFBWl9kanhMYkVOQnlmV2xnMmItSzExV0RMenhnUGd5VkJWeHhyWm5NcDMwRzZCMS1LVGFXWm16UTQ1a3d5TjFZbkhfbGJvOU1TeW9nSWl0LUhxMXNmdDhlYVd6VQ?oc=5"
+   "severity": 3,
+   "region": "United States",
+   "summary": "Nvidia shares fell 34% over the past three months, continuing a decline.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzNuQ0RKUVlRSGw4YThkUExYS0drWUtLRlQ2V29WV3kxX1NqUmFkQ1ZlRWFoVGF6Q2tqU2lGcG1uUEIyUmV2U0pyNVdXc0hiZGVtNzR0Nzk4aXRsV01ieGpGTng0azBQTkcwaFl2QkV3UVdsX1NZOWY3NUlOdlJRaURvR0VDdTRRcWJnMENBY01KVG1MOUV0bC1FOWxNTEVZZnVjOW81UjU0LV9iZGxGSUpTNTU4RGg4V01LSHc1UHdHR1dZVHkyMVpGQ0c0cW9STXp3a3FUQQ?oc=5"
   },
   {
-   "id": "evt-563659ee9f90",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T05:00:08Z",
+   "id": "evt-ed9e76787332",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T09:20:11Z",
    "event_type": "economic",
    "severity": 3,
    "region": "Global",
-   "summary": "Financial Times reports the energy sector faces a $675bn bill for a 'just in case' system intended to reduce disruption.",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUZweDM1T2FDNmNwRHdsMDBqZ3ZqTkRuTGgyNFhnMjBmU3JobEo0b2lqaFVfd2JyVWVyMlRteWQxaE1GRUhDTGFsdllmdnNqOTZ4Mm1XaTkzbVBlTEZ0cUoyUm1tWnMxa3VqdzU0LXlpa2g3WENqTkNveG5kZjJNeDI3eEU?oc=5"
+   "summary": "Battery pack prices rise 5% in 2026, second increase on record.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQVlVc1BLUGVoY1l2ZDlQMWNRRFFSb1JtQkxOSE1BZnpSeHdXQURRUHZCQnFaMUtRLWFmQkEwcjJmVDIwS1diOEdoWl9LQ3duUGFuQW5zbTdaOUZjTzZDMTVvS1djeXNJcjhiWlJMTnJ0RG04aGVuYnloSVJTUUlDdURMazFJRHBOa0VGdkxyaGRpRFZoQWE2amoyX25PYUd5VGVpbDRLZUFzampyTmg1T05HbkFkOWdLb1ZpamhxaVc?oc=5"
   },
   {
-   "id": "evt-5a575472740e",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T00:00:00Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "Europe",
-   "summary": "Azerbaijan's oil output decline is shifting Europe's preferred crude supply",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSi0zUnNaR2xhZ2hnTzEydWg4R2ljdUZuZXhBT205SHpPWjd1cGdQTDlKY1gtby1lbThLSVNKazhHd1k5M19xS3ZLYXhUbGZwUW9DTXBUWllOZmVFcGtKVmZxYkxobmJKQm9hUUYxYjM5a1RvRWlzSnZod1R1Sl8wbE5jZ19HTkpfUWhoZkN6M0tjd2p3Ym5lMlBuQ3BDSkttazZ4ZmNR0gGrAUFVX3lxTE5HMXZwUlJuaDhhcnRycVVyN1cwcXJqOEZnaVNhSHR3S3ZBcmQ1Z1V6UEpNVmV2a3h3UERYUTdwaExGLW5Ua1B6d1RmRWJOY1laYk1oQWlXUkdhcm9kbVVLTDNVcjhpOS1US3JEdW9IWHl4TUNnUHdnLVlweUtZWW84cV9NUmliUWxFb1F5SDlBaFl3SEU0ekxYdW5CVmVJeUZYYVZMcnYydU9iWQ?oc=5"
-  },
-  {
-   "id": "evt-de42f8f578e8",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T15:05:00Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "North America",
-   "summary": "Archer's acquisition of Boeing shares could give it advantage over Joby in air taxi market.",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vMERueEZCUDU5RzRJY2FwblVBYVdXbWpCaV9ScC1ZVHZFY2hFRDBGR3VfbVVPNlg4Q3FOUm12R1pjaDZyWjY5alg2aUxSMlR1WGJzajZ0WVNuLUZxYnVoeUtselZOQWUwWEc5dWQ4TDZtRmhOVnc?oc=5"
-  },
-  {
-   "id": "evt-2fc5fb375273",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T15:22:43Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "North America",
-   "summary": "Chevron analysts project continued consolidation, maintaining support above $210.13, suggesting buyers retain control.",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkxjWi1OZEZaYkhVN2JhaDVpZFROZkIySzhaX1RsUUdtSzVYNkxsY21GcTBUeUZNU05DRFh1OHE3S3JPU2VJYkVwcVhHUE1EVzBRMzUwTGZLemdjNl93N1k5YnI2US1xaXQ2Mm5sMlZISkFPN3NSY3d0ZUlEMjhWbTVtS3RuTVkyaHRFNjIybGNMd2c?oc=5"
-  },
-  {
-   "id": "evt-18dd0c6cc056",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T11:39:00Z",
+   "id": "evt-372abb13d27e",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:06:02Z",
    "event_type": "economic",
    "severity": 3,
    "region": "US",
-   "summary": "Boeing's expanding defense business could support its turnaround, depending on defense spending trends.",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdWI3VzlUbldJU20taTN0QWJTMUc0OHJ3MmxqdGtJTWJHXzZBZ3NkMGtkR1dLMjRHWjRsZnVKNm9sUjJxWXlxYXpHekdLeVZVcllOYUpWUjZ5a0pTSGE3M1dyMzNfemlHV25wS3V5QUdUWkpzdlU3LU1JNDkwRDNuM1BmdzNzNVh1cUJQRE51dEsxN1RhY1JhMnhiSm1sVk9ORkNZMFBZREU?oc=5"
+   "summary": "Nvidia, Alphabet, Oracle and Meta warned investors of a potential $20 billion earnings shortfall, rattling Wall Street.",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFJiYWZacGdmYkJCdlE0SllyeHEwMFNTRU1fR1VVM3NWU3dHZnRBOGpfYm1HTzF5aDA1Q3lYNVN3RWVaSURCa21MNm1HVkU0cy1GMi1PWllZUGNVT2NFLW5ocWtBUmpUT0J4Wk1DV2VES0RNOTZWZmtLdWdaT0p4ZkMzQm5zVjh3c3NtUzhrQmxGdEdvbE4tdExjSEpaZlRXclNrcHlBQ0FtbmxtZE5mdl9ycWZUQk1EX1NMdTQ0ektyVDdsWVE?oc=5"
   },
   {
-   "id": "evt-0ded3071d248",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T07:06:23Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "Global",
-   "summary": "LME aluminium cash price settled at $2,981 per tonne as opening stocks fell and supply remained constrained.",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0o3ak91Z1ItT2ZMTEIweTNlU0RvQk9NUEUyWEQyNk05VU5ESkZKTlpjZkIyRnh6SUNKZjZMMHpuSk9WNG0taDRFOXltVzA1d01aWU05bDVGbjNSOFVIWEVSR1RDYXdPc2JuQXh4bEJUb2IzRDMzMVpFc01RNHJYNUUycUNSa3R1UVhjYUwwY1pEMXNfa3BkQjlBM1hiZHMwTTZES25VOVlnMU1iN19WemRJRGdNOUd1TC1UNHZnNE9Mck5kdW43WXM5Wks?oc=5"
-  },
-  {
-   "id": "evt-1da77302c7a5",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T15:41:01Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "US",
-   "summary": "Amazon shares rose on Black Friday earnings and AI expansion news.",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQTJ1RU5YNjYwN080N0RIamg4NUJ4Z1gyYmtCb0E1cmxQNmtRWjUzdjhwakpuYWZoT29nRWpCd2VEazViT3FhaW1HUWVnY1AzTERBYW12SExPQXIyWU5ZX3BRN2Q3MXhpdkVzTW5Sal9XWmFVVFJkSDRWck52N1FmQ1lPb2ZuMGtjYmRiZWsyQS1TaDhLOVFXaFdtNW9PSjBvRGhnLU00LXhaWTNKTVVJbUVZRUQ?oc=5"
-  },
-  {
-   "id": "evt-b2c426f6c561",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T03:57:40Z",
-   "event_type": "geopolitical",
+   "id": "evt-9ecde3d85e6c",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T01:54:24Z",
+   "event_type": "military",
    "severity": 5,
+   "region": "Europe",
+   "summary": "Russian forces launched a deadly daytime attack in a Kyiv neighbourhood, killing at least five and injuring over 50.",
+   "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "evt-683b62192746",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T09:34:00Z",
+   "event_type": "economic",
+   "severity": 3,
    "region": "Middle East",
-   "summary": "Iran says a two-day proposal to open the Strait of Hormuz is on the table; its navy reports three oil tankers hit mines in the strait, blaming US assurances.",
-   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
+   "summary": "Iranian steel mills raise domestic prices and halt flat steel export offers.",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbThDdnZSNjVTVnNmNktPMFk5bFZTTy0ta3hZVFhmWTlETmFQVDN4VzlyMjd4WDJhcWtkMGRUX3Bla0VpbF9MRUFsU1pKQmlPektVYm5fR3F3UGU4S0oyaXNHUTZ3OWxGd0ZQYmNTSVdqWmFFNkd1ZnFOSXlUOXlKeWoybjJjaEloZ24yTGp3OThRT3BkYWZBdU8wWjYzUjQ2Yi10Q0o0a3BKZVdUMk9KaTM0cmtTbGFtZFAtRDdkZEk1MGhhRGNVOU1Tc09pdkJ3YUNBdk1rV3dUWXdXSzVId21PRjB4bFBtZ3M0YUh0eGpOUHI5UldqVTlLVkYtb0hZb2c?oc=5"
   },
   {
-   "id": "evt-75efb753a724",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T10:28:00Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "U.S. gasoline and diesel retail prices fell each day in November 2026, according to WSJ data.",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3VULWFmRmpCcWhTcDdjdEFUY2VXMFh4RC1mTDVoWGtTOGRxNTRUblZUNVFCYW5HYjd5cmpCY1RQc1pqa1NtdWdOamZmUXNZSFNjeGU0aTQwaFJibzZGcDhPOXhhYS1wTUFJaWFKcmU1NHVxblJucUNqMVFLVWRVRV9EZkdrQ19GYm1DaU9CT0ltVzdZNFJYcE1SeDM1MFVoVzloeFhGd1BUWXpULVJNa2VpNlFReWtrdzE0TExvU0lhVmNycWJIQW42UlNRYVBrSzVkRWhROWNvbG9QdDVkVVBoTFNsS3lnRDFibjFtRnp4Y09fSG9N?oc=5"
+   "id": "evt-8d072537cd3a",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T04:38:00Z",
+   "event_type": "military",
+   "severity": 4,
+   "region": "Middle East",
+   "summary": "Oil prices rise as shipping attacks in the Strait of Hormuz heighten supply concerns.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOdUYxclFLWjR4dmVUOXp0ZUpsQlJmTjdXTl9MdVFJMlJrWEotUkhPNDY3Y3M5TmhVLXJ0QlROVFBkNGtfVlRLekstVUhMbTU5V3llaElkQVlPTmVHZU93c3RFVXl4LXNNRlNEeDZvTnB0Z21tRmtrbWZURlTSAYIBQVVfeXFMT0E0OGJJTzBmakZhbVAwSnVQQWJCQm5XZWRPQTRsMkV6bUZ5c1JET0lMc19qOTVHOUtqZmE4eFh3ZGVyN1RUdFdnRHdhbzJvVlZVMF9MNENwMC04RG12eTBrWHhOWXBjX1RKT3AtUS16NDhDcEFhT3ptdVZkVHVlV0ZBQQ?oc=5"
   },
   {
-   "id": "evt-5a7761e0e745",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T10:37:42Z",
-   "event_type": "natural_disaster",
-   "severity": 3,
-   "region": "US",
-   "summary": "Los Angeles recorded over 100 aftershocks following a recent earthquake, with experts predicting a week‑long sequence.",
-   "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "evt-87b3563ee279",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T04:35:03Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "India",
-   "summary": "Gold spot price in India was reported on Nov 30, with rates quoted by FXStreet.",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmxnYl9mbnVSRkJESVpnX0RFNExwWXZpX3ZacVl3RTgxY2RFeGZhZXVPVWllWWcydjdPNC1oNDJ5Y0tkRXBHUWZCbWVHeEV0TE1vX29yUjA4amdNQTlGR0tSQ1FBM3dzeVFET1hEZXdtNDZTcGtsRy0zREZUeEpYRDNOLTdINjlBc0tBUlhGTEs4eUZydElOczBCWEg3cE5IZG9uQzdR?oc=5"
-  },
-  {
-   "id": "evt-32f0389b4af1",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T03:22:55Z",
-   "event_type": "economic",
-   "severity": 2,
-   "region": "United States",
-   "summary": "North Carolina will see higher gasoline prices as 41-cent tax ends and Relief at Pump Act expires.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEFZa2E4SE1YWjVDYm4xLTZJdEMza2NrTzgyX1g0ZWMybmpfZkVZVm9YbU1kbjFsYk84MmF1TDhQUGtHRWdsRkQ0cVZObXJlNHVjNDR1STBOMGFEeDhIdlRVWnB2S1FPMFZPcHIwbzdXaFJnOFgzVGdOZThHSjJvQVNOTXhMTGdjcnBwc1NYUVNaZ0tlQ3E3UHl0aE1ueVJMZURGeGxGYTBPN1ZQdWpEQk1qNnd5QklRS2400gHAAUFVX3lxTE92bGRQZDBxNlpWLUdma2dqbHBleThWSDRualZHZ2xLdHpHQU1HaEFuVmZjVnlUNjNGUDRLYldlWFRjTEIxOS1IOFMyN0cwYm43Tk5iLXR4dWJoQndGRF95R1Y0d2otOVcyLXB4OTc0MmFXNHBkaWhGM1hnM25oV3FQRGVUYUp3OU9CRWNFQk9sb2JKQmNGVnBvOXdnODhwOFlvZUcwZEdhQ1M2X0I5SDdZTXlhellRd2p6bEY5VHFQQQ?oc=5"
-  },
-  {
-   "id": "evt-b5f02cdd21d7",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T21:59:17Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "Global",
-   "summary": "Benign temperatures and ample supply are keeping physical natural gas prices low, according to Natural Gas Intelligence.",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2p4U1NBemtnWE4xR0tGZi0zV0xRZUZ3UnBpWE9LVWtJZWRNVGZmeEZSa0I0TTBDMS1fX2dlYzZ3SFVGTFhHUllfTHY3YU93U19PQ2FOaThMQ3ZYaThiWkxHNmhPRjNTcl85M3ZJYkNVMHpDazl0V0xOYzk3ZUxhbFFKVTJxZFRSUTg1Y3pjVWJRYlQ0d0JSd2JhamlvUk1DWW93eA?oc=5"
-  },
-  {
-   "id": "evt-5cd65f4aa2d2",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T21:55:53Z",
+   "id": "evt-18e9c70b97d4",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T08:00:00Z",
    "event_type": "economic",
    "severity": 2,
    "region": "US",
-   "summary": "Netflix is expected to record its first annual loss since 2022, prompting concerns ahead of its earnings release.",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUWZaSkpqUHBVV1dKa3FvYWd2bUJseXRWYXI4cnpXTjhBMnV5RWJlTnRsTk5sZ0hNNlAzd0dJZHQxWDVndTVhSk5XQ3lOX212X1V6d2NUZHpJXzZXQjJUdmt4WTgzd0I1bUZuV0VCZlNqQ3g0TGQ0QVNjRkJ5bzRWUHZUYTFyNHE5WjFTUGJCQWZmb2xHT1g3NnZ3M292ZF8zRmJQOGtISU5LeTBReVNpTmR6LXctOWxIX1JUcTB1aWx3c19nVHh6SU1xanR6dGlfVGw3NXdxTzFyQ1J2UUFwYTRlWkR4V0dEa3dMV0hyQV9XSk96OExUQTBSTWgxNUUzcnhValRnVHo2R3RfMFI4?oc=5"
+   "summary": "JPMorgan reports higher loan balances; Michael Burry is reported to be short the stock; the article also cites a voting program.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaWNTYUpsWkRjd21rYmJCSG9ndzNsdk05V3RaaXY5ZnR0Uzh2WE9oYzA5c2RiQUlkOXlQMDJHdW9ncUZrSEVQeXFEa1dDNENCOVVfeXhPUkp0QzdPbzR6cmRUcDNXZEE1cHlsdjdSeHdxcE5DM3ROdGpuV2hWRFpkbVB2S0lfU0ZKSDBSSHVQZ1FCR1B3bnd4UTk3am5ZdmU2ZDB0SUF2a0xuZXlaN3BETjhJcXFicFZRMG5MbzZ3?oc=5"
   },
   {
-   "id": "evt-6c49614f559c",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T06:02:15Z",
-   "event_type": "political",
-   "severity": 2,
-   "region": "US",
-   "summary": "Jensen Huang, reinstated boss of AI chipmaker Nvidia, appears before US Congress behind closed doors to face lawmakers' questions.",
-   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "evt-37aabbe65c88",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T06:37:43Z",
+   "id": "evt-0aa838bd9da0",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T04:44:15Z",
    "event_type": "geopolitical",
    "severity": 4,
-   "region": "East Asia",
-   "summary": "North Korean leader Kim Jong Un will travel to China for a meeting with President Xi Jinping, his second visit this year.",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   "region": "Middle East",
+   "summary": "Iran warns of retaliation over US blockade, threatening to cut Gulf oil exports.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss"
   },
   {
-   "id": "evt-c94a057b851f",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T03:17:43Z",
+   "id": "evt-5dfad00e8eb3",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:50:00Z",
+   "event_type": "political",
+   "severity": 3,
+   "region": "US",
+   "summary": "Nvidia faces scrutiny as Trump, Congress, and the GTC event test the AI company's stock, highlighting political pressure on the firm.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTdoWHZFV2FvQ2UwV1V6empYNlB6cEhNZVlwZVI0cWFDRlpwOUxsVm1yZG5GQjAzY2tKVHdJLWNpOFdFQk8yWjdELTVvWEJ6OXh4N1JsbHpza0tDaTBoZ2gxVFFOM0tWQ1JyZlhwY18wRlVnb0JINV9XNVV4STc2cGFlZUxYTWxNd1oyVWh3UTY2RXFJX0NGSE1nY3VURWV3cVRqM3JBOA?oc=5"
+  },
+  {
+   "id": "evt-eba0ebde1a11",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T08:10:37Z",
+   "event_type": "political",
+   "severity": 3,
+   "region": "US",
+   "summary": "US lawmakers accused Nvidia CEO Jensen Huang of wilful blindness to chip‑technology security risks, raising national‑security concerns.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
+  },
+  {
+   "id": "evt-34f4907aed54",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T09:41:06Z",
+   "event_type": "economic",
+   "severity": 5,
+   "region": "US",
+   "summary": "Warren Buffett died at 96, leaving a $160 billion fortune to be distributed by his heirs and foundations by 2034.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss"
+  },
+  {
+   "id": "evt-a95eb02448a1",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T01:04:00Z",
    "event_type": "economic",
    "severity": 3,
    "region": "Global",
-   "summary": "Silver price forecast shows XAG/USD losing early gains as US dollar strengthens on AI recovery.",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS0EwOVFieWFNT2RvMWI4MjN2aWh6ZFNnaGh6ekc4anJhVWUyd082eVZKRU1ZTkNPZ1YxYVVNRTB3OGJiZ3poaWdsWTVNelVWSnllNWlkcmdtZEg4d1NnNEVNUVJQQmY2ZV80amRmM2xGRENjUm5Vc3g4d29XcVNYZDFGOEQ1S2pSb3lJcXktVnpJZXhtUFo5WjBjLWdITDBRQkhOOWhCTmp6ald6N21pQjRjbExYRmhvVUFDTllHb2N2eTFxaEU1Xw?oc=5"
+   "summary": "Aluminum spot prices rose modestly from recent lows, but analysts say upside remains limited.",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNQ0pMajJYdFBzQld4TGtMV3pLRUFqc3ZVVExJRjFGRW83TWg5UVNDdFd5Tjl3aVpNQnhrNkN3dEU4bWU1eVJ5ZnpTd04zOVItNmxjOUswckt4TjJGa0FVRXpCMmw4YnNJQ09acFQ2RkQwbnExX2tncWNXNGM5Vk45eFlVQVRMQmVYd1BoTE9WVGtLVUx0VjA0dC01NFVGTkp6aTkyWmhNMUpOVGRCdFo5S19SWFlTRVRUY2oySUxHSThweVNCQlZxd1VOdkRPd2l3QlZDQ3BwT21wVWFJV081M19wQVRJdEd5a3VhMFMzTUNTOUpQSmhUaDlsbEdGVzRRWm84cHJsclpxWWFXVjdtNm82cHBaNmNRV3BYVw?oc=5"
   },
   {
-   "id": "evt-42e7e1307c52",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T02:47:00Z",
-   "event_type": "economic",
+   "id": "evt-c0c9cb627041",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:51:48Z",
+   "event_type": "political",
    "severity": 3,
-   "region": "United States",
-   "summary": "Bill Gates sold most of his Microsoft shares; Steve Ballmer retained majority, now earning ~$3M per day.",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDFMNlM3cjhLMXNjMFVFSTMtTmxNOEpHUUotdF83NEVNLVVIR3BabWpaSkYzblVHMGZQX1pXSEJxLTZEMkxDUDd5SEVjVGstajlZemtLem9OSVJHZ0Vvd05weUNRT2VjS0J4M0VuWkc0bkRuSVBMcmREQk1kaTlWclhBNVlYWGxBc2ZOMEpvS0NZbGFvNmQzdUFUYzdOUQ?oc=5"
+   "region": "US",
+   "summary": "Nvidia CEO Jensen Huang questioned by US lawmakers for 12 hours over his temporary exit amid a China spy scandal, with Republicans accusing him of evasiveness and wilful blindness.",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "evt-764dd1445fa4",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T16:09:01Z",
+   "id": "evt-c8f3d7fe4415",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:37:46Z",
    "event_type": "economic",
    "severity": 3,
    "region": "Europe",
-   "summary": "Swedish steelmaker SSAB announced plans to raise flat‑rolled plate prices by $60 per tonne.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzgyaDlHekVLZGhlRG9CMEk2b243SFA2a3VrekV0SlZ3bDZoaEFuaEdQak5FQUpNODllYlJWVVpiWXhDcEE0a29qUXRPenBRZHZYSkY4X1NDZVRTalNaR0RlYVhCWkM0V2tpUHJBcVUycjBSNWoyUldkclBnc0JUWVpFRzVaZkJOSUFNSw?oc=5"
+   "summary": "Yara's shares surged after JPMorgan issued a double upgrade, citing supportive demand and reduced risks, boosting investor confidence.",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekxfRUJUOVBwUW0xQThza05tbTJqUFpBdUI5dDBYeU9Bc21OX0hKUzZPY1NtQzZ0TTJEQl9TdlJGblQ4VXhYTXR3bzVnVTJqZUN2U3Nqd09oaVU1dF81ekhSZzVMOEZpeHFFSGh3Zk9aVmJPcm9kUGJ5MzhCRmZWWlNhVGViNzExTWUtZWtJYmd1aHhiT3Bxc0kwNGdHZGhkM3gwRV9PYTNtTmNSblBIc040QWFHYi1fMUxoVUkzMWhDRno0Y3NHd0l0U2NTTm9F?oc=5"
   },
   {
-   "id": "evt-7e632c5624db",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T17:36:41Z",
+   "id": "evt-47ce16bb1421",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T02:21:00Z",
    "event_type": "geopolitical",
-   "severity": 3,
-   "region": "US",
-   "summary": "Nvidia promotes new export control as CEO Jensen Huang prepares for US Congress hearings; lawmakers to probe his affair with alleged Chinese spy.",
-   "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss"
+   "severity": 4,
+   "region": "Middle East",
+   "summary": "Oil prices rose about 1% as shipping attacks in the Strait of Hormuz raised concerns over supply disruptions.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5"
   },
   {
-   "id": "evt-04ee9b56b346",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T23:20:10Z",
+   "id": "evt-c10ea726e39b",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:48:04Z",
+   "event_type": "geopolitical",
+   "severity": 4,
+   "region": "Europe",
+   "summary": "The UK announced sanctions against Russia's response to the Starlink satellite system, signaling a geopolitical move amid tensions with the satellite operator.",
+   "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "evt-c5659c76fd34",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T10:30:02Z",
+   "event_type": "economic",
+   "severity": 3,
+   "region": "United States",
+   "summary": "Visa has experienced five 20%+ stock declines since its IPO, each followed by a new high.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVE9Qbl9kUEktMDFmcDNsZkg5Tkh5eXBlalhhVENtZXhWWkZ2ZW52M3BaYnJwMVpJZ05wbmhpdHNOQVZSQnEyS1FnTHRURW9saC11T0w3aE5RaUg3Y1lrMkVCdlJrTktsRmFXdDN1S0lIdDR0Y09qQ0ljN2F2VU9mdU1mckc4SEVMWjNXX3pLVGViMEVJWlpmaDVkanQyU0t3YndfaXRVcGpFaUFPa1JZbmc2NlRaVFBDakRpWWZSN3REOFd0R205LWpuUFdZMWM4UWR1dnJpOA?oc=5"
+  },
+  {
+   "id": "evt-acd381aede81",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T09:02:32Z",
+   "event_type": "economic",
+   "severity": 2,
+   "region": "Asia",
+   "summary": "Japan's aluminum premium negotiations have opened with lower price offers, signaling possible downward pressure on aluminum premiums.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEo0dHp6UXJDVlpYY0Q0c1VSY0JEYzc3cTVlME5aaWs5R1M2eUp1UGpudkpTTk5IRkNxZnMzTVdhRWpTWWlpaTZldTR2a2tyS29lS1BqXzVhMF9RR2Uxa1hrZ19wQWVEVUxCT3RUUWNuYnozeWhFZE5FSlVrQ0t3WDB5QUxQVTZS?oc=5"
+  },
+  {
+   "id": "evt-a50bc477004f",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T06:02:06Z",
+   "event_type": "geopolitical",
+   "severity": 4,
+   "region": "Middle East",
+   "summary": "US sanctions under Trump’s Operation Economic Outcast have weakened Iran’s currency to an all‑time low, increasing costs of basic goods.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss"
+  },
+  {
+   "id": "evt-9908b93c950e",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T04:03:00Z",
    "event_type": "economic",
    "severity": 3,
    "region": "Global",
-   "summary": "Goldman Sachs says Australian ASX rare‑earth miners like Lindian and Brazilian producers are undervalued and look cheap.",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZDh4c3JZd1l5UlhPc2FZYlR5Vmk4Vi1RQ0FiMEFtTTNaekIzWHhJYU1kVDFVZGlvZDdNNkVybzF4Q2JjVE9OVVk2WFJiRXNMSGNqX3daaTY2dmM4RldPdDNaYWhHQVV5N29BSWFUXzJmbXEtY3BSaUZTUGFtWmtSM0Vpd1pMY2VyMU5oMTRySkFtYmxqQy1icXp4VjRIWmFZNTdISjBhSk5tTVpsV3ZCX1ZXZVJWYjFqUDJxS2xlVGlDaWxCbGxTMkl0RQ?oc=5"
+   "summary": "Mastercard announced a $16 billion share repurchase program and a 15% dividend increase.",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN3ZrLUp2OWM0eU16SEdyc3BrWldEQ092SGNSbGloNGFBOGt3N1BiOXl4NTFWQ3l1amtMQTlPNmNOVGQyaU56d1BGWFJucEcybXJyLVc0VUl1WVQ3ZzV0bFE5QlljdHVHd2FxbHFpcjE3blRFSDNCUUVsY1RlaHYyNkYzeG5CdDR6cmVIWW9QWkNiNlpwTVp0RERWODViRWc1YlJDVHQ4cWRtQVlqVmlGd0F4dUFkNGg5dXlPWFAxVDRkdURldF9lUlQ2Q3dMaldNVV9aZ3RlZnNzSXNrb25BMktRNTBWMWhzbHZYd1BycEJtdw?oc=5"
   },
   {
-   "id": "evt-cc644aa29a00",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T05:30:02Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "Global",
-   "summary": "Tech billionaire investor buys three AI stocks after selling shares in Microsoft and Meta.",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcVgyMGJjYm42UUlYQU1hMXZ2V2VoMEExdDhDdFdJemVpLUI0QkxvdzZEcmRTajd2SzgtV1BLSF9VOFVzZEdqVVJQa0dOVnZCcjQtaVI1RHJwMG1LOU5mQmVVWmIzQjg1RnJYTXBBaHFJQW4tRVVOVjRjS3IxY2RaQUM4Z2hkQzdkSEh0TWlScXp0a2x3R0VBeW1va2J2UUYwOGpYMkNmZFJjcDQtRlN1WVV1TklfRnNJcHE2elczcXVmV0hyYWd4M0JsU1piZmV4MVg5dmhnekU3XzBlVU14cFpEMlh5MWpJQmdFaGNsWmw0V1JybFE?oc=5"
-  },
-  {
-   "id": "evt-71035b51987a",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T16:46:33Z",
+   "id": "evt-5e6d472a8e47",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T03:30:00Z",
    "event_type": "economic",
    "severity": 2,
    "region": "Global",
-   "summary": "Apple shares slipped after the company announced Siri AI integration deals with the Associated Press, CNN and the BBC.",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZDJFLThEU0xkeFRrZkhnTU1YeVc4VEhsQnM3aGNqYlhQSlhkZ2REdWhNNzRRTmNYT3dQUm5Oa19PbVlCYXNpS1ZSR2dGSVVqYlNlSlBmRUlEWDl6blRySDBDTkRTMk9mVVoyT0w2d1FRRVYxRkgwTkNramlNMzd5X0JFTThSVGE3X1c1ZnJ5dWFJdHV4ck4tcGpfbjY3d0stcU5PWkdIck5ZTmJBb0xzQTc5dEs5aDAwWlNVWGhNS1ZSOFB2ZFEw?oc=5"
+   "summary": "Jeff Bezos announced a strategic partnership supporting AI startup Anthropic.",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON01LQ0dSclB6S0pnTHV0WlNnbGVPMzBDb3plQ2JKYWRPYUFCdDRHNzQwZWt6MTVHakZXakNxZ25Yc2lfU1BMWUNaUkpKOE1LY2lJOEdLdWhfUGU4WGM5M1oyUlZYcXhsbVl0dk9SSm1tZlB6dUNPNlpxMzNCMzkwY3RMNVdpbTdRclBsdmtpSWcwbXhsSEpoNVFSRFk5V1N2VHBZNDRfWHh1MURW?oc=5"
   },
   {
-   "id": "evt-d5575367404f",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T12:56:15Z",
-   "event_type": "other",
-   "severity": 2,
-   "region": "US",
-   "summary": "Visa revenue up 13%, hedge fund ownership fell.",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNai0tejd6eUNUaVBYd21FZ1NKeU5qaWZIVEhnVklOdVpjNkFvNFcxN3hXYTg3QVBkOG5GMnJVZ2tUWmZJMnpxMUlwRTA1ZXhSQkFHRmVrYzhibV9UNlJ0eUJZRDB3R2dVRFJ0UzRSa0gxQzFMNmJBN2tncHhtZ1Q3U3ZDblNJVTNzUU1ramZfWGFjOHBaWHc?oc=5"
-  },
-  {
-   "id": "evt-88e4b30a0d45",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T14:03:37Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "Forecasts from 24/7 Wall St. suggest Exxon Mobil's share price could rise over 2026‑2027, reflecting expectations of higher earnings.",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2twWW9ocDJrOHowTUlWMGZNTU5ralg1T3pOd0w0NmZHOC1FMzUwRVRMX2FyTG1PVnpIWGdjOGFKX05ES05PcEFLUkV3bFgxdmRiSTBiUmpab216ZG1MUWJMTmpidGpLcnRCa2hoSnRocHd2VDcyaTlSbklMYXYydV9sUzh6eElsRzhEdHg0aWk?oc=5"
-  },
-  {
-   "id": "evt-46da5cbeee43",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T21:52:00Z",
+   "id": "evt-d168c03cac9d",
+   "date": "2026-12-02",
+   "dt": "2026-12-02T08:34:39Z",
    "event_type": "economic",
    "severity": 2,
-   "region": "US",
-   "summary": "The Dow Jones rose as Alphabet shares surged, driven by a bullish call from investor Bill Ackman.",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2M5d19lQVBESVo1c3AyQXVvRGRiUFQ0UkZla2Y1anpvY24wNldpSHVPd0VwRU1feGRicXQyR3h3MzdpbFZvUDUwemM4c2Rydmk0c3lENHhGN2NnVm9RNXhtU1hBRjlCdDAtWWpyQjlWaGhGZlU3dVk3RVRmUXZURFcta2N0Ym1NdHlKVm0tcDJZNS1IeTA4VFh4azlBdDdZQlQzNTJCY3R6VjNRYUlEbENNcWlkZVVV?oc=5"
-  },
-  {
-   "id": "evt-67a1a9309b81",
-   "date": "2026-11-30",
-   "dt": "2026-11-30T07:42:31Z",
-   "event_type": "economic",
-   "severity": 3,
-   "region": "US",
-   "summary": "Natural gas futures fell as traders awaited weather forecasts.",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnRQUGE0Z0d6SFVJSjR1YUM3Ui1DVDRGRDlpT2VlSnpyM0VpQnF2MXJWQVN2Y1dZUlBoV25DMUhrTTR3MVRTYXJTT3FjMUpWVjBWS2NZTFRscWZJcERIMERPZFB3ZG9SLUd2N2VRWG9BeVNTWDdaaTdtNXZ5NjRqcEtiZUF0dElNS3Azdk95QkVPMy04VjlnYVJoVGxsSnFYUHJVeEc3a1FhQkNkT2JRX3BCaDZwaUlWWWxtYXlfUGp1S2c?oc=5"
+   "region": "Global",
+   "summary": "Mastercard reported resilient fundamentals and strong growth drivers, supporting its outlook and potentially boosting its stock price.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFdCeUptU3BiNXcyNU1BRUxjcmVSTG55MFBCX0ZOQUFSbnQtQTdVbjFUM1c0YVAyMXdEZ2w3UnhkS216YTZMZlUxUHNlWk5UTU5uZEpzdXNPLTc0aDJWb3lraWdRQ25UUVM3WXV2eEZubkxLaUZ5SG1jU25DQWlwdmMyY0ZfSnAyZkJkZmJkeTVaRk11cTdMVE92c0tDSTFPUF9PektMclJzY3BLOEQ4?oc=5"
   }
  ]
 }
