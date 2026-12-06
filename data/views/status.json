@@ -1,108 +1,108 @@
 {
  "project": "EventPulse",
- "updated_at": "2026-12-06T07:50:03Z",
- "run_id": "run-2026-12-06T0750",
+ "updated_at": "2026-12-06T20:44:58Z",
+ "run_id": "run-2026-12-06T2044",
  "healthy": true,
  "stages": {
   "ingest_prices": {
    "stage": "ingest_prices",
    "ok": true,
    "message": "0 new price snapshots",
-   "started_at": "2026-12-06T07:44:56Z",
-   "ended_at": "2026-12-06T07:45:04Z",
+   "started_at": "2026-12-06T20:40:01Z",
+   "ended_at": "2026-12-06T20:40:11Z",
    "count": 0
   },
   "ingest_news": {
    "stage": "ingest_news",
    "ok": true,
-   "message": "99 new items (rss 30, gdelt 0, disasters 29, asset 40, pruned 195)",
-   "started_at": "2026-12-06T07:45:04Z",
-   "ended_at": "2026-12-06T07:45:57Z",
-   "count": 99
+   "message": "133 new items (rss 37, gdelt 0, disasters 32, asset 64, pruned 9)",
+   "started_at": "2026-12-06T20:40:11Z",
+   "ended_at": "2026-12-06T20:41:04Z",
+   "count": 133
   },
   "extract": {
    "stage": "extract",
    "ok": true,
-   "message": "90 events extracted from 90 items",
-   "started_at": "2026-12-06T07:45:57Z",
-   "ended_at": "2026-12-06T07:47:48Z",
-   "count": 90
+   "message": "120 events extracted from 120 items",
+   "started_at": "2026-12-06T20:41:04Z",
+   "ended_at": "2026-12-06T20:43:14Z",
+   "count": 120
   },
   "explain": {
    "stage": "explain",
    "ok": true,
    "message": "0 new moves, 0 new causal notes",
-   "started_at": "2026-12-06T07:47:48Z",
-   "ended_at": "2026-12-06T07:47:52Z",
+   "started_at": "2026-12-06T20:43:14Z",
+   "ended_at": "2026-12-06T20:43:20Z",
    "count": 0
   },
   "predict": {
    "stage": "predict",
    "ok": true,
-   "message": "2 predictions from 16 events; 3 duplicate call(s) dropped; 23 new events left for next run",
-   "started_at": "2026-12-06T07:47:52Z",
-   "ended_at": "2026-12-06T07:50:02Z",
-   "count": 2
+   "message": "3 predictions from 16 events; 1 duplicate call(s) dropped; 10 new events left for next run",
+   "started_at": "2026-12-06T20:43:20Z",
+   "ended_at": "2026-12-06T20:44:56Z",
+   "count": 3
   },
   "resolve": {
    "stage": "resolve",
    "ok": true,
    "message": "0 resolved, 0 voided, 0 waiting for a close",
-   "started_at": "2026-12-06T07:50:02Z",
-   "ended_at": "2026-12-06T07:50:02Z",
+   "started_at": "2026-12-06T20:44:56Z",
+   "ended_at": "2026-12-06T20:44:56Z",
    "count": 0
   },
   "reflect": {
    "stage": "reflect",
    "ok": true,
    "message": "accuracy 34.0% (447/1315), 1 reflection note(s)",
-   "started_at": "2026-12-06T07:50:02Z",
-   "ended_at": "2026-12-06T07:50:03Z",
+   "started_at": "2026-12-06T20:44:56Z",
+   "ended_at": "2026-12-06T20:44:58Z",
    "count": 1
   }
  },
  "llm_usage": {
-  "run_started_utc": "2026-12-06T07:44:56Z",
+  "run_started_utc": "2026-12-06T20:40:01Z",
   "by_model": [
    {
     "provider": "groq",
     "model": "openai/gpt-oss-120b",
-    "calls": 17,
-    "ok": 12,
-    "errors": 5,
-    "prompt_tokens": 17226,
-    "completion_tokens": 12191,
-    "total_tokens": 29417
+    "calls": 23,
+    "ok": 14,
+    "errors": 9,
+    "prompt_tokens": 21618,
+    "completion_tokens": 14468,
+    "total_tokens": 36086
    },
    {
     "provider": "groq",
     "model": "openai/gpt-oss-20b",
-    "calls": 20,
+    "calls": 23,
     "ok": 13,
-    "errors": 7,
-    "prompt_tokens": 19634,
-    "completion_tokens": 16521,
-    "total_tokens": 36155
+    "errors": 10,
+    "prompt_tokens": 19406,
+    "completion_tokens": 16752,
+    "total_tokens": 36158
    },
    {
     "provider": "openrouter",
     "model": "particle-ai/particle-1:free",
-    "calls": 7,
-    "ok": 5,
-    "errors": 2,
-    "prompt_tokens": 8754,
-    "completion_tokens": 4489,
-    "total_tokens": 13243
+    "calls": 10,
+    "ok": 9,
+    "errors": 1,
+    "prompt_tokens": 14552,
+    "completion_tokens": 7156,
+    "total_tokens": 21708
    },
    {
     "provider": "openrouter",
     "model": "stealth/tinsel-alpha",
-    "calls": 2,
-    "ok": 2,
+    "calls": 1,
+    "ok": 1,
     "errors": 0,
-    "prompt_tokens": 2314,
-    "completion_tokens": 114,
-    "total_tokens": 2428
+    "prompt_tokens": 1159,
+    "completion_tokens": 59,
+    "total_tokens": 1218
    }
   ]
  }
