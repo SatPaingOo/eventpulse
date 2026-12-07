@@ -1,108 +1,108 @@
 {
  "project": "EventPulse",
- "updated_at": "2026-12-06T20:44:58Z",
- "run_id": "run-2026-12-06T2044",
+ "updated_at": "2026-12-07T08:33:23Z",
+ "run_id": "run-2026-12-07T0833",
  "healthy": true,
  "stages": {
   "ingest_prices": {
    "stage": "ingest_prices",
    "ok": true,
-   "message": "0 new price snapshots",
-   "started_at": "2026-12-06T20:40:01Z",
-   "ended_at": "2026-12-06T20:40:11Z",
-   "count": 0
+   "message": "11 new price snapshots",
+   "started_at": "2026-12-07T08:27:56Z",
+   "ended_at": "2026-12-07T08:28:03Z",
+   "count": 11
   },
   "ingest_news": {
    "stage": "ingest_news",
    "ok": true,
-   "message": "133 new items (rss 37, gdelt 0, disasters 32, asset 64, pruned 9)",
-   "started_at": "2026-12-06T20:40:11Z",
-   "ended_at": "2026-12-06T20:41:04Z",
-   "count": 133
+   "message": "115 new items (rss 33, gdelt 0, disasters 25, asset 57, pruned 190)",
+   "started_at": "2026-12-07T08:28:03Z",
+   "ended_at": "2026-12-07T08:28:52Z",
+   "count": 115
   },
   "extract": {
    "stage": "extract",
    "ok": true,
-   "message": "120 events extracted from 120 items",
-   "started_at": "2026-12-06T20:41:04Z",
-   "ended_at": "2026-12-06T20:43:14Z",
-   "count": 120
+   "message": "101 events extracted from 101 items",
+   "started_at": "2026-12-07T08:28:52Z",
+   "ended_at": "2026-12-07T08:31:04Z",
+   "count": 101
   },
   "explain": {
    "stage": "explain",
    "ok": true,
-   "message": "0 new moves, 0 new causal notes",
-   "started_at": "2026-12-06T20:43:14Z",
-   "ended_at": "2026-12-06T20:43:20Z",
-   "count": 0
+   "message": "11 new moves, 9 new causal notes",
+   "started_at": "2026-12-07T08:31:04Z",
+   "ended_at": "2026-12-07T08:31:27Z",
+   "count": 9
   },
   "predict": {
    "stage": "predict",
    "ok": true,
-   "message": "3 predictions from 16 events; 1 duplicate call(s) dropped; 10 new events left for next run",
-   "started_at": "2026-12-06T20:43:20Z",
-   "ended_at": "2026-12-06T20:44:56Z",
-   "count": 3
+   "message": "2 predictions from 16 events; 4 new events left for next run",
+   "started_at": "2026-12-07T08:31:27Z",
+   "ended_at": "2026-12-07T08:33:05Z",
+   "count": 2
   },
   "resolve": {
    "stage": "resolve",
    "ok": true,
-   "message": "0 resolved, 0 voided, 0 waiting for a close",
-   "started_at": "2026-12-06T20:44:56Z",
-   "ended_at": "2026-12-06T20:44:56Z",
-   "count": 0
+   "message": "3 resolved, 0 voided, 2 waiting for a close",
+   "started_at": "2026-12-07T08:33:05Z",
+   "ended_at": "2026-12-07T08:33:05Z",
+   "count": 3
   },
   "reflect": {
    "stage": "reflect",
    "ok": true,
-   "message": "accuracy 34.0% (447/1315), 1 reflection note(s)",
-   "started_at": "2026-12-06T20:44:56Z",
-   "ended_at": "2026-12-06T20:44:58Z",
+   "message": "accuracy 34.1% (449/1318), 1 reflection note(s)",
+   "started_at": "2026-12-07T08:33:05Z",
+   "ended_at": "2026-12-07T08:33:23Z",
    "count": 1
   }
  },
  "llm_usage": {
-  "run_started_utc": "2026-12-06T20:40:01Z",
+  "run_started_utc": "2026-12-07T08:27:56Z",
   "by_model": [
    {
     "provider": "groq",
     "model": "openai/gpt-oss-120b",
-    "calls": 23,
+    "calls": 22,
     "ok": 14,
-    "errors": 9,
-    "prompt_tokens": 21618,
-    "completion_tokens": 14468,
-    "total_tokens": 36086
+    "errors": 8,
+    "prompt_tokens": 20824,
+    "completion_tokens": 14301,
+    "total_tokens": 35125
    },
    {
     "provider": "groq",
     "model": "openai/gpt-oss-20b",
-    "calls": 23,
-    "ok": 13,
-    "errors": 10,
-    "prompt_tokens": 19406,
-    "completion_tokens": 16752,
-    "total_tokens": 36158
+    "calls": 31,
+    "ok": 20,
+    "errors": 11,
+    "prompt_tokens": 21864,
+    "completion_tokens": 18026,
+    "total_tokens": 39890
    },
    {
     "provider": "openrouter",
     "model": "particle-ai/particle-1:free",
-    "calls": 10,
-    "ok": 9,
-    "errors": 1,
-    "prompt_tokens": 14552,
-    "completion_tokens": 7156,
-    "total_tokens": 21708
+    "calls": 9,
+    "ok": 5,
+    "errors": 4,
+    "prompt_tokens": 8407,
+    "completion_tokens": 4022,
+    "total_tokens": 12429
    },
    {
     "provider": "openrouter",
     "model": "stealth/tinsel-alpha",
-    "calls": 1,
-    "ok": 1,
+    "calls": 4,
+    "ok": 4,
     "errors": 0,
-    "prompt_tokens": 1159,
-    "completion_tokens": 59,
-    "total_tokens": 1218
+    "prompt_tokens": 4282,
+    "completion_tokens": 912,
+    "total_tokens": 5194
    }
   ]
  }
