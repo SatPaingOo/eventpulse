@@ -1,108 +1,98 @@
 {
  "project": "EventPulse",
- "updated_at": "2026-12-08T02:21:41Z",
- "run_id": "run-2026-12-08T0221",
+ "updated_at": "2026-12-08T23:44:15Z",
+ "run_id": "run-2026-12-08T2344",
  "healthy": true,
  "stages": {
   "ingest_prices": {
    "stage": "ingest_prices",
    "ok": true,
-   "message": "0 new price snapshots",
-   "started_at": "2026-12-08T02:14:12Z",
-   "ended_at": "2026-12-08T02:14:18Z",
-   "count": 0
+   "message": "67 new price snapshots",
+   "started_at": "2026-12-08T23:37:10Z",
+   "ended_at": "2026-12-08T23:37:18Z",
+   "count": 67
   },
   "ingest_news": {
    "stage": "ingest_news",
    "ok": true,
-   "message": "186 new items (rss 40, gdelt 0, disasters 39, asset 107, pruned 290)",
-   "started_at": "2026-12-08T02:14:18Z",
-   "ended_at": "2026-12-08T02:15:09Z",
-   "count": 186
+   "message": "204 new items (rss 45, gdelt 0, disasters 37, asset 122, pruned 7)",
+   "started_at": "2026-12-08T23:37:18Z",
+   "ended_at": "2026-12-08T23:38:10Z",
+   "count": 204
   },
   "extract": {
    "stage": "extract",
    "ok": true,
-   "message": "171 events extracted from 171 items; 6 unread left for next run",
-   "started_at": "2026-12-08T02:15:09Z",
-   "ended_at": "2026-12-08T02:19:24Z",
-   "count": 171
+   "message": "200 events extracted from 200 items",
+   "started_at": "2026-12-08T23:38:10Z",
+   "ended_at": "2026-12-08T23:41:36Z",
+   "count": 200
   },
   "explain": {
    "stage": "explain",
    "ok": true,
-   "message": "0 new moves, 0 new causal notes",
-   "started_at": "2026-12-08T02:19:24Z",
-   "ended_at": "2026-12-08T02:19:29Z",
-   "count": 0
+   "message": "67 new moves, 20 new causal notes",
+   "started_at": "2026-12-08T23:41:36Z",
+   "ended_at": "2026-12-08T23:42:53Z",
+   "count": 20
   },
   "predict": {
    "stage": "predict",
    "ok": true,
-   "message": "5 predictions from 16 events; 7 new events left for next run",
-   "started_at": "2026-12-08T02:19:29Z",
-   "ended_at": "2026-12-08T02:21:16Z",
-   "count": 5
+   "message": "3 predictions from 16 events; 3 duplicate call(s) dropped; 23 new events left for next run",
+   "started_at": "2026-12-08T23:42:53Z",
+   "ended_at": "2026-12-08T23:44:13Z",
+   "count": 3
   },
   "resolve": {
    "stage": "resolve",
    "ok": true,
-   "message": "0 resolved, 0 voided, 2 waiting for a close",
-   "started_at": "2026-12-08T02:21:16Z",
-   "ended_at": "2026-12-08T02:21:16Z",
-   "count": 0
+   "message": "2 resolved, 0 voided, 0 waiting for a close",
+   "started_at": "2026-12-08T23:44:13Z",
+   "ended_at": "2026-12-08T23:44:13Z",
+   "count": 2
   },
   "reflect": {
    "stage": "reflect",
    "ok": true,
-   "message": "accuracy 34.1% (449/1318), 1 reflection note(s)",
-   "started_at": "2026-12-08T02:21:16Z",
-   "ended_at": "2026-12-08T02:21:41Z",
+   "message": "accuracy 34.1% (450/1320), 1 reflection note(s)",
+   "started_at": "2026-12-08T23:44:13Z",
+   "ended_at": "2026-12-08T23:44:15Z",
    "count": 1
   }
  },
  "llm_usage": {
-  "run_started_utc": "2026-12-08T02:14:12Z",
+  "run_started_utc": "2026-12-08T23:37:10Z",
   "by_model": [
    {
     "provider": "groq",
     "model": "openai/gpt-oss-120b",
-    "calls": 27,
-    "ok": 18,
-    "errors": 9,
-    "prompt_tokens": 28182,
-    "completion_tokens": 20013,
-    "total_tokens": 48195
+    "calls": 39,
+    "ok": 24,
+    "errors": 15,
+    "prompt_tokens": 30546,
+    "completion_tokens": 24562,
+    "total_tokens": 55108
    },
    {
     "provider": "groq",
     "model": "openai/gpt-oss-20b",
-    "calls": 31,
-    "ok": 18,
-    "errors": 13,
-    "prompt_tokens": 28483,
-    "completion_tokens": 24763,
-    "total_tokens": 53246
+    "calls": 46,
+    "ok": 25,
+    "errors": 21,
+    "prompt_tokens": 29709,
+    "completion_tokens": 26230,
+    "total_tokens": 55939
    },
    {
     "provider": "openrouter",
-    "model": "particle-ai/particle-1:free",
-    "calls": 11,
-    "ok": 0,
-    "errors": 11,
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "total_tokens": 0
-   },
-   {
-    "provider": "openrouter",
-    "model": "stealth/tinsel-alpha",
-    "calls": 11,
-    "ok": 11,
+    "model": "meta/muse-ember-1.1:free",
+    "calls": 22,
+    "ok": 22,
     "errors": 0,
-    "prompt_tokens": 11589,
-    "completion_tokens": 3139,
-    "total_tokens": 14728
+    "prompt_tokens": 29638,
+    "completion_tokens": 93079,
+    "total_tokens": 122717
    }
   ]
  }
