@@ -1,98 +1,98 @@
 {
  "project": "EventPulse",
- "updated_at": "2026-12-08T23:44:15Z",
- "run_id": "run-2026-12-08T2344",
+ "updated_at": "2026-12-09T11:42:04Z",
+ "run_id": "run-2026-12-09T1142",
  "healthy": true,
  "stages": {
   "ingest_prices": {
    "stage": "ingest_prices",
    "ok": true,
-   "message": "67 new price snapshots",
-   "started_at": "2026-12-08T23:37:10Z",
-   "ended_at": "2026-12-08T23:37:18Z",
-   "count": 67
+   "message": "11 new price snapshots",
+   "started_at": "2026-12-09T11:37:16Z",
+   "ended_at": "2026-12-09T11:37:26Z",
+   "count": 11
   },
   "ingest_news": {
    "stage": "ingest_news",
    "ok": true,
-   "message": "204 new items (rss 45, gdelt 0, disasters 37, asset 122, pruned 7)",
-   "started_at": "2026-12-08T23:37:18Z",
-   "ended_at": "2026-12-08T23:38:10Z",
-   "count": 204
+   "message": "124 new items (rss 30, gdelt 0, disasters 19, asset 75, pruned 322)",
+   "started_at": "2026-12-09T11:37:26Z",
+   "ended_at": "2026-12-09T11:38:18Z",
+   "count": 124
   },
   "extract": {
    "stage": "extract",
    "ok": true,
-   "message": "200 events extracted from 200 items",
-   "started_at": "2026-12-08T23:38:10Z",
-   "ended_at": "2026-12-08T23:41:36Z",
-   "count": 200
+   "message": "105 events extracted from 105 items; 12 unread left for next run",
+   "started_at": "2026-12-09T11:38:18Z",
+   "ended_at": "2026-12-09T11:40:43Z",
+   "count": 105
   },
   "explain": {
    "stage": "explain",
    "ok": true,
-   "message": "67 new moves, 20 new causal notes",
-   "started_at": "2026-12-08T23:41:36Z",
-   "ended_at": "2026-12-08T23:42:53Z",
-   "count": 20
+   "message": "11 new moves, 2 new causal notes",
+   "started_at": "2026-12-09T11:40:43Z",
+   "ended_at": "2026-12-09T11:40:50Z",
+   "count": 2
   },
   "predict": {
    "stage": "predict",
    "ok": true,
-   "message": "3 predictions from 16 events; 3 duplicate call(s) dropped; 23 new events left for next run",
-   "started_at": "2026-12-08T23:42:53Z",
-   "ended_at": "2026-12-08T23:44:13Z",
-   "count": 3
+   "message": "2 predictions from 16 events; 23 new events left for next run",
+   "started_at": "2026-12-09T11:40:50Z",
+   "ended_at": "2026-12-09T11:42:01Z",
+   "count": 2
   },
   "resolve": {
    "stage": "resolve",
    "ok": true,
-   "message": "2 resolved, 0 voided, 0 waiting for a close",
-   "started_at": "2026-12-08T23:44:13Z",
-   "ended_at": "2026-12-08T23:44:13Z",
-   "count": 2
+   "message": "0 resolved, 0 voided, 0 waiting for a close",
+   "started_at": "2026-12-09T11:42:01Z",
+   "ended_at": "2026-12-09T11:42:02Z",
+   "count": 0
   },
   "reflect": {
    "stage": "reflect",
    "ok": true,
    "message": "accuracy 34.1% (450/1320), 1 reflection note(s)",
-   "started_at": "2026-12-08T23:44:13Z",
-   "ended_at": "2026-12-08T23:44:15Z",
+   "started_at": "2026-12-09T11:42:02Z",
+   "ended_at": "2026-12-09T11:42:04Z",
    "count": 1
   }
  },
  "llm_usage": {
-  "run_started_utc": "2026-12-08T23:37:10Z",
+  "run_started_utc": "2026-12-09T11:37:16Z",
   "by_model": [
    {
     "provider": "groq",
     "model": "openai/gpt-oss-120b",
-    "calls": 39,
-    "ok": 24,
-    "errors": 15,
-    "prompt_tokens": 30546,
-    "completion_tokens": 24562,
-    "total_tokens": 55108
+    "calls": 24,
+    "ok": 14,
+    "errors": 10,
+    "prompt_tokens": 19616,
+    "completion_tokens": 16359,
+    "total_tokens": 35975
    },
    {
     "provider": "groq",
     "model": "openai/gpt-oss-20b",
-    "calls": 46,
-    "ok": 25,
-    "errors": 21,
-    "prompt_tokens": 29709,
-    "completion_tokens": 26230,
-    "total_tokens": 55939
+    "calls": 21,
+    "ok": 11,
+    "errors": 10,
+    "prompt_tokens": 16688,
+    "completion_tokens": 17435,
+    "total_tokens": 34123
    },
    {
     "provider": "openrouter",
     "model": "meta/muse-ember-1.1:free",
-    "calls": 22,
-    "ok": 22,
+    "calls": 14,
+    "ok": 14,
     "errors": 0,
-    "prompt_tokens": 29638,
-    "completion_tokens": 93079,
-    "total_tokens": 122717
+    "prompt_tokens": 23455,
+    "completion_tokens": 52426,
+    "total_tokens": 75881
    }
   ]
  }
