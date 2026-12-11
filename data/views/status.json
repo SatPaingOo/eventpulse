@@ -1,98 +1,98 @@
 {
  "project": "EventPulse",
- "updated_at": "2026-12-10T03:22:14Z",
- "run_id": "run-2026-12-10T0322",
+ "updated_at": "2026-12-11T06:04:18Z",
+ "run_id": "run-2026-12-11T0604",
  "healthy": true,
  "stages": {
   "ingest_prices": {
    "stage": "ingest_prices",
    "ok": true,
-   "message": "28 new price snapshots",
-   "started_at": "2026-12-10T03:16:21Z",
-   "ended_at": "2026-12-10T03:16:32Z",
-   "count": 28
+   "message": "49 new price snapshots",
+   "started_at": "2026-12-11T05:57:00Z",
+   "ended_at": "2026-12-11T05:57:08Z",
+   "count": 49
   },
   "ingest_news": {
    "stage": "ingest_news",
    "ok": true,
-   "message": "151 new items (rss 32, gdelt 0, disasters 36, asset 83, pruned 313)",
-   "started_at": "2026-12-10T03:16:32Z",
-   "ended_at": "2026-12-10T03:17:25Z",
-   "count": 151
+   "message": "207 new items (rss 48, gdelt 0, disasters 30, asset 129, pruned 286)",
+   "started_at": "2026-12-11T05:57:08Z",
+   "ended_at": "2026-12-11T05:57:59Z",
+   "count": 207
   },
   "extract": {
    "stage": "extract",
    "ok": true,
-   "message": "152 events extracted from 152 items",
-   "started_at": "2026-12-10T03:17:25Z",
-   "ended_at": "2026-12-10T03:20:29Z",
-   "count": 152
+   "message": "197 events extracted from 197 items",
+   "started_at": "2026-12-11T05:57:59Z",
+   "ended_at": "2026-12-11T06:02:04Z",
+   "count": 197
   },
   "explain": {
    "stage": "explain",
    "ok": true,
-   "message": "28 new moves, 7 new causal notes",
-   "started_at": "2026-12-10T03:20:29Z",
-   "ended_at": "2026-12-10T03:20:43Z",
-   "count": 7
+   "message": "49 new moves, 20 new causal notes",
+   "started_at": "2026-12-11T06:02:04Z",
+   "ended_at": "2026-12-11T06:02:58Z",
+   "count": 20
   },
   "predict": {
    "stage": "predict",
    "ok": true,
-   "message": "5 predictions from 16 events; 1 duplicate call(s) dropped; 36 new events left for next run",
-   "started_at": "2026-12-10T03:20:43Z",
-   "ended_at": "2026-12-10T03:22:06Z",
-   "count": 5
+   "message": "4 predictions from 16 events; 66 new events left for next run",
+   "started_at": "2026-12-11T06:02:58Z",
+   "ended_at": "2026-12-11T06:04:17Z",
+   "count": 4
   },
   "resolve": {
    "stage": "resolve",
    "ok": true,
-   "message": "0 resolved, 0 voided, 7 waiting for a close",
-   "started_at": "2026-12-10T03:22:06Z",
-   "ended_at": "2026-12-10T03:22:06Z",
-   "count": 0
+   "message": "11 resolved, 0 voided, 9 waiting for a close",
+   "started_at": "2026-12-11T06:04:17Z",
+   "ended_at": "2026-12-11T06:04:17Z",
+   "count": 11
   },
   "reflect": {
    "stage": "reflect",
    "ok": true,
-   "message": "accuracy 34.1% (450/1320), 1 reflection note(s)",
-   "started_at": "2026-12-10T03:22:06Z",
-   "ended_at": "2026-12-10T03:22:14Z",
+   "message": "accuracy 34.1% (454/1331), 1 reflection note(s)",
+   "started_at": "2026-12-11T06:04:17Z",
+   "ended_at": "2026-12-11T06:04:18Z",
    "count": 1
   }
  },
  "llm_usage": {
-  "run_started_utc": "2026-12-10T03:16:21Z",
+  "run_started_utc": "2026-12-11T05:57:00Z",
   "by_model": [
    {
     "provider": "groq",
     "model": "openai/gpt-oss-120b",
-    "calls": 26,
-    "ok": 16,
-    "errors": 10,
-    "prompt_tokens": 24046,
-    "completion_tokens": 16772,
-    "total_tokens": 40818
+    "calls": 37,
+    "ok": 25,
+    "errors": 12,
+    "prompt_tokens": 30669,
+    "completion_tokens": 25414,
+    "total_tokens": 56083
    },
    {
     "provider": "groq",
     "model": "openai/gpt-oss-20b",
-    "calls": 32,
-    "ok": 19,
-    "errors": 13,
-    "prompt_tokens": 22194,
-    "completion_tokens": 20971,
-    "total_tokens": 43165
+    "calls": 46,
+    "ok": 26,
+    "errors": 20,
+    "prompt_tokens": 31402,
+    "completion_tokens": 27044,
+    "total_tokens": 58446
    },
    {
     "provider": "openrouter",
     "model": "meta/muse-ember-1.1:free",
-    "calls": 15,
-    "ok": 15,
+    "calls": 19,
+    "ok": 19,
     "errors": 0,
-    "prompt_tokens": 23311,
-    "completion_tokens": 58473,
-    "total_tokens": 81784
+    "prompt_tokens": 27275,
+    "completion_tokens": 70427,
+    "total_tokens": 97702
    }
   ]
  }
