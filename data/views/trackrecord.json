@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T05:40:03Z",
- "total_resolved": 1361,
- "hits": 467,
- "misses": 894,
- "accuracy": 34.3,
+ "generated_at": "2026-12-18T17:53:44Z",
+ "total_resolved": 1364,
+ "hits": 469,
+ "misses": 895,
+ "accuracy": 34.4,
  "baseline": {
   "random_pct": 33.3,
-  "best_naive_pct": 36.0,
+  "best_naive_pct": 36.1,
   "best_naive_strategy": "up"
  },
  "by_confidence": [
@@ -18,9 +18,9 @@
   },
   {
    "value": "medium (50–69)",
-   "n": 1091,
-   "hits": 376,
-   "accuracy": 34.5
+   "n": 1094,
+   "hits": 378,
+   "accuracy": 34.6
   },
   {
    "value": "low (<50)",
@@ -34,18 +34,18 @@
    {
     "dimension": "event_type",
     "value": "unknown",
-    "n": 1361,
-    "hits": 467,
-    "accuracy": 34.3
+    "n": 1364,
+    "hits": 469,
+    "accuracy": 34.4
    }
   ],
   "direction": [
    {
     "dimension": "direction",
     "value": "down",
-    "n": 301,
+    "n": 302,
     "hits": 96,
-    "accuracy": 31.9
+    "accuracy": 31.8
    },
    {
     "dimension": "direction",
@@ -57,9 +57,9 @@
    {
     "dimension": "direction",
     "value": "up",
-    "n": 1015,
-    "hits": 360,
-    "accuracy": 35.5
+    "n": 1017,
+    "hits": 362,
+    "accuracy": 35.6
    }
   ],
   "asset": [
@@ -213,9 +213,9 @@
    {
     "dimension": "asset",
     "value": "NVDA",
-    "n": 41,
+    "n": 42,
     "hits": 12,
-    "accuracy": 29.3
+    "accuracy": 28.6
    },
    {
     "dimension": "asset",
@@ -241,9 +241,9 @@
    {
     "dimension": "asset",
     "value": "REMX",
-    "n": 7,
-    "hits": 2,
-    "accuracy": 28.6
+    "n": 8,
+    "hits": 3,
+    "accuracy": 37.5
    },
    {
     "dimension": "asset",
@@ -269,9 +269,9 @@
    {
     "dimension": "asset",
     "value": "UNH",
-    "n": 8,
-    "hits": 4,
-    "accuracy": 50.0
+    "n": 9,
+    "hits": 5,
+    "accuracy": 55.6
    },
    {
     "dimension": "asset",
