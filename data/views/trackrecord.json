@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T18:07:28Z",
- "total_resolved": 1359,
+ "generated_at": "2026-12-18T05:40:03Z",
+ "total_resolved": 1361,
  "hits": 467,
- "misses": 892,
- "accuracy": 34.4,
+ "misses": 894,
+ "accuracy": 34.3,
  "baseline": {
   "random_pct": 33.3,
-  "best_naive_pct": 36.1,
+  "best_naive_pct": 36.0,
   "best_naive_strategy": "up"
  },
  "by_confidence": [
@@ -18,7 +18,7 @@
   },
   {
    "value": "medium (50–69)",
-   "n": 1089,
+   "n": 1091,
    "hits": 376,
    "accuracy": 34.5
   },
@@ -34,18 +34,18 @@
    {
     "dimension": "event_type",
     "value": "unknown",
-    "n": 1359,
+    "n": 1361,
     "hits": 467,
-    "accuracy": 34.4
+    "accuracy": 34.3
    }
   ],
   "direction": [
    {
     "dimension": "direction",
     "value": "down",
-    "n": 300,
+    "n": 301,
     "hits": 96,
-    "accuracy": 32.0
+    "accuracy": 31.9
    },
    {
     "dimension": "direction",
@@ -57,7 +57,7 @@
    {
     "dimension": "direction",
     "value": "up",
-    "n": 1014,
+    "n": 1015,
     "hits": 360,
     "accuracy": 35.5
    }
@@ -304,16 +304,16 @@
    {
     "dimension": "asset",
     "value": "WTI",
-    "n": 246,
+    "n": 247,
     "hits": 121,
-    "accuracy": 49.2
+    "accuracy": 49.0
    },
    {
     "dimension": "asset",
     "value": "XAG/USD",
-    "n": 53,
+    "n": 54,
     "hits": 18,
-    "accuracy": 34.0
+    "accuracy": 33.3
    },
    {
     "dimension": "asset",
