@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T21:20:29Z",
- "total_resolved": 1370,
- "hits": 471,
- "misses": 899,
- "accuracy": 34.4,
+ "generated_at": "2026-12-22T06:55:38Z",
+ "total_resolved": 1373,
+ "hits": 473,
+ "misses": 900,
+ "accuracy": 34.5,
  "baseline": {
   "random_pct": 33.3,
   "best_naive_pct": 36.3,
@@ -12,15 +12,15 @@
  "by_confidence": [
   {
    "value": "high (≥70)",
-   "n": 104,
+   "n": 105,
    "hits": 44,
-   "accuracy": 42.3
+   "accuracy": 41.9
   },
   {
    "value": "medium (50–69)",
-   "n": 1099,
-   "hits": 379,
-   "accuracy": 34.5
+   "n": 1101,
+   "hits": 381,
+   "accuracy": 34.6
   },
   {
    "value": "low (<50)",
@@ -34,9 +34,9 @@
    {
     "dimension": "event_type",
     "value": "unknown",
-    "n": 1370,
-    "hits": 471,
-    "accuracy": 34.4
+    "n": 1373,
+    "hits": 473,
+    "accuracy": 34.5
    }
   ],
   "direction": [
@@ -57,9 +57,9 @@
    {
     "dimension": "direction",
     "value": "up",
-    "n": 1019,
-    "hits": 364,
-    "accuracy": 35.7
+    "n": 1022,
+    "hits": 366,
+    "accuracy": 35.8
    }
   ],
   "asset": [
@@ -94,9 +94,9 @@
    {
     "dimension": "asset",
     "value": "Brent",
-    "n": 146,
-    "hits": 64,
-    "accuracy": 43.8
+    "n": 147,
+    "hits": 65,
+    "accuracy": 44.2
    },
    {
     "dimension": "asset",
@@ -304,16 +304,16 @@
    {
     "dimension": "asset",
     "value": "WTI",
-    "n": 247,
-    "hits": 121,
-    "accuracy": 49.0
+    "n": 248,
+    "hits": 122,
+    "accuracy": 49.2
    },
    {
     "dimension": "asset",
     "value": "XAG/USD",
-    "n": 54,
+    "n": 55,
     "hits": 18,
-    "accuracy": 33.3
+    "accuracy": 32.7
    },
    {
     "dimension": "asset",
