@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-22T19:37:49Z",
- "total_resolved": 1373,
- "hits": 473,
- "misses": 900,
- "accuracy": 34.5,
+ "generated_at": "2026-12-23T06:17:10Z",
+ "total_resolved": 1379,
+ "hits": 477,
+ "misses": 902,
+ "accuracy": 34.6,
  "baseline": {
   "random_pct": 33.3,
-  "best_naive_pct": 36.3,
+  "best_naive_pct": 36.5,
   "best_naive_strategy": "up"
  },
  "by_confidence": [
   {
    "value": "high (≥70)",
-   "n": 105,
-   "hits": 44,
-   "accuracy": 41.9
+   "n": 106,
+   "hits": 45,
+   "accuracy": 42.5
   },
   {
    "value": "medium (50–69)",
-   "n": 1101,
-   "hits": 381,
-   "accuracy": 34.6
+   "n": 1106,
+   "hits": 384,
+   "accuracy": 34.7
   },
   {
    "value": "low (<50)",
@@ -34,18 +34,18 @@
    {
     "dimension": "event_type",
     "value": "unknown",
-    "n": 1373,
-    "hits": 473,
-    "accuracy": 34.5
+    "n": 1379,
+    "hits": 477,
+    "accuracy": 34.6
    }
   ],
   "direction": [
    {
     "dimension": "direction",
     "value": "down",
-    "n": 306,
-    "hits": 96,
-    "accuracy": 31.4
+    "n": 308,
+    "hits": 97,
+    "accuracy": 31.5
    },
    {
     "dimension": "direction",
@@ -57,9 +57,9 @@
    {
     "dimension": "direction",
     "value": "up",
-    "n": 1022,
-    "hits": 366,
-    "accuracy": 35.8
+    "n": 1026,
+    "hits": 369,
+    "accuracy": 36.0
    }
   ],
   "asset": [
@@ -94,9 +94,9 @@
    {
     "dimension": "asset",
     "value": "Brent",
-    "n": 147,
-    "hits": 65,
-    "accuracy": 44.2
+    "n": 148,
+    "hits": 66,
+    "accuracy": 44.6
    },
    {
     "dimension": "asset",
@@ -108,9 +108,9 @@
    {
     "dimension": "asset",
     "value": "COPPER",
-    "n": 53,
-    "hits": 13,
-    "accuracy": 24.5
+    "n": 54,
+    "hits": 14,
+    "accuracy": 25.9
    },
    {
     "dimension": "asset",
@@ -150,9 +150,9 @@
    {
     "dimension": "asset",
     "value": "HEATOIL",
-    "n": 20,
+    "n": 21,
     "hits": 10,
-    "accuracy": 50.0
+    "accuracy": 47.6
    },
    {
     "dimension": "asset",
@@ -199,9 +199,9 @@
    {
     "dimension": "asset",
     "value": "NATGAS",
-    "n": 39,
-    "hits": 19,
-    "accuracy": 48.7
+    "n": 40,
+    "hits": 20,
+    "accuracy": 50.0
    },
    {
     "dimension": "asset",
@@ -304,16 +304,16 @@
    {
     "dimension": "asset",
     "value": "WTI",
-    "n": 248,
-    "hits": 122,
-    "accuracy": 49.2
+    "n": 249,
+    "hits": 123,
+    "accuracy": 49.4
    },
    {
     "dimension": "asset",
     "value": "XAG/USD",
-    "n": 55,
+    "n": 56,
     "hits": 18,
-    "accuracy": 32.7
+    "accuracy": 32.1
    },
    {
     "dimension": "asset",
