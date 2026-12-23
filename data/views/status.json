@@ -1,95 +1,95 @@
 {
  "project": "EventPulse",
- "updated_at": "2026-12-23T06:17:12Z",
- "run_id": "run-2026-12-23T0617",
+ "updated_at": "2026-12-23T19:12:28Z",
+ "run_id": "run-2026-12-23T1912",
  "healthy": true,
  "stages": {
   "ingest_prices": {
    "stage": "ingest_prices",
    "ok": true,
-   "message": "11 new price snapshots",
-   "started_at": "2026-12-23T06:11:28Z",
-   "ended_at": "2026-12-23T06:11:35Z",
-   "count": 11
+   "message": "28 new price snapshots",
+   "started_at": "2026-12-23T19:05:38Z",
+   "ended_at": "2026-12-23T19:05:44Z",
+   "count": 28
   },
   "ingest_news": {
    "stage": "ingest_news",
    "ok": true,
-   "message": "113 new items (rss 35, gdelt 0, disasters 18, asset 60, pruned 128)",
-   "started_at": "2026-12-23T06:11:35Z",
-   "ended_at": "2026-12-23T06:12:24Z",
-   "count": 113
+   "message": "161 new items (rss 34, gdelt 0, disasters 26, asset 101, pruned 5)",
+   "started_at": "2026-12-23T19:05:44Z",
+   "ended_at": "2026-12-23T19:06:39Z",
+   "count": 161
   },
   "extract": {
    "stage": "extract",
    "ok": true,
-   "message": "114 events extracted from 114 items",
-   "started_at": "2026-12-23T06:12:24Z",
-   "ended_at": "2026-12-23T06:15:09Z",
-   "count": 114
+   "message": "146 events extracted from 146 items; 6 unread left for next run",
+   "started_at": "2026-12-23T19:06:39Z",
+   "ended_at": "2026-12-23T19:10:33Z",
+   "count": 146
   },
   "explain": {
    "stage": "explain",
    "ok": true,
-   "message": "11 new moves, 2 new causal notes",
-   "started_at": "2026-12-23T06:15:09Z",
-   "ended_at": "2026-12-23T06:15:18Z",
-   "count": 2
+   "message": "28 new moves, 6 new causal notes",
+   "started_at": "2026-12-23T19:10:33Z",
+   "ended_at": "2026-12-23T19:10:44Z",
+   "count": 6
   },
   "predict": {
    "stage": "predict",
    "ok": true,
-   "message": "5 predictions from 16 events; 2 duplicate call(s) dropped; 46 new events left for next run",
-   "started_at": "2026-12-23T06:15:18Z",
-   "ended_at": "2026-12-23T06:17:10Z",
-   "count": 5
+   "message": "0 predictions from 16 events; 2 duplicate call(s) dropped; 51 new events left for next run",
+   "started_at": "2026-12-23T19:10:44Z",
+   "ended_at": "2026-12-23T19:12:26Z",
+   "count": 0
   },
   "resolve": {
    "stage": "resolve",
    "ok": true,
-   "message": "6 resolved, 0 voided, 6 waiting for a close",
-   "started_at": "2026-12-23T06:17:10Z",
-   "ended_at": "2026-12-23T06:17:10Z",
+   "message": "6 resolved, 0 voided, 0 waiting for a close",
+   "started_at": "2026-12-23T19:12:26Z",
+   "ended_at": "2026-12-23T19:12:27Z",
    "count": 6
   },
   "reflect": {
    "stage": "reflect",
    "ok": true,
-   "message": "accuracy 34.6% (477/1379), 1 reflection note(s)",
-   "started_at": "2026-12-23T06:17:10Z",
-   "ended_at": "2026-12-23T06:17:12Z",
+   "message": "accuracy 34.8% (482/1385), 1 reflection note(s)",
+   "started_at": "2026-12-23T19:12:27Z",
+   "ended_at": "2026-12-23T19:12:28Z",
    "count": 1
   }
  },
  "llm_usage": {
-  "run_started_utc": "2026-12-23T06:11:28Z",
+  "run_started_utc": "2026-12-23T19:05:38Z",
   "by_model": [
    {
     "provider": "groq",
     "model": "openai/gpt-oss-120b",
-    "calls": 22,
-    "ok": 14,
-    "errors": 8,
-    "prompt_tokens": 19875,
-    "completion_tokens": 14849,
-    "total_tokens": 34724
+    "calls": 29,
+    "ok": 19,
+    "errors": 10,
+    "prompt_tokens": 28585,
+    "completion_tokens": 20496,
+    "total_tokens": 49081
    },
    {
     "provider": "groq",
     "model": "openai/gpt-oss-20b",
-    "calls": 23,
-    "ok": 14,
-    "errors": 9,
-    "prompt_tokens": 21531,
-    "completion_tokens": 19500,
-    "total_tokens": 41031
+    "calls": 31,
+    "ok": 19,
+    "errors": 12,
+    "prompt_tokens": 25749,
+    "completion_tokens": 23570,
+    "total_tokens": 49319
    },
    {
     "provider": "openrouter",
     "model": "google/gemma-4-26b-a4b-it:free",
-    "calls": 2,
+    "calls": 4,
     "ok": 0,
-    "errors": 2,
+    "errors": 4,
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0
@@ -97,9 +97,9 @@
    {
     "provider": "openrouter",
     "model": "google/gemma-4-31b-it:free",
-    "calls": 2,
+    "calls": 4,
     "ok": 0,
-    "errors": 2,
+    "errors": 4,
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0
@@ -107,12 +107,12 @@
    {
     "provider": "openrouter",
     "model": "liquid/lfm-3-1.7b:free",
-    "calls": 2,
-    "ok": 2,
+    "calls": 4,
+    "ok": 4,
     "errors": 0,
-    "prompt_tokens": 2929,
-    "completion_tokens": 9969,
-    "total_tokens": 12898
+    "prompt_tokens": 6288,
+    "completion_tokens": 19775,
+    "total_tokens": 26063
    },
    {
     "provider": "openrouter",
@@ -127,19 +127,19 @@
    {
     "provider": "openrouter",
     "model": "particle-ai/particle-1:free",
-    "calls": 10,
-    "ok": 8,
-    "errors": 2,
-    "prompt_tokens": 14049,
-    "completion_tokens": 5960,
-    "total_tokens": 20009
+    "calls": 11,
+    "ok": 7,
+    "errors": 4,
+    "prompt_tokens": 11833,
+    "completion_tokens": 4456,
+    "total_tokens": 16289
    },
    {
     "provider": "openrouter",
     "model": "prime-intellect/intellect-4:free",
-    "calls": 2,
+    "calls": 4,
     "ok": 0,
-    "errors": 2,
+    "errors": 4,
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0
@@ -147,9 +147,9 @@
    {
     "provider": "openrouter",
     "model": "z-ai/glm-5.3:free",
-    "calls": 2,
+    "calls": 4,
     "ok": 0,
-    "errors": 2,
+    "errors": 4,
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0
@@ -157,9 +157,9 @@
    {
     "provider": "openrouter",
     "model": "~z-ai/glm-latest:free",
-    "calls": 2,
+    "calls": 4,
     "ok": 0,
-    "errors": 2,
+    "errors": 4,
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0
