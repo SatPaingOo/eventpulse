@@ -1,78 +1,78 @@
 {
  "project": "EventPulse",
- "updated_at": "2026-12-24T06:27:10Z",
- "run_id": "run-2026-12-24T0627",
+ "updated_at": "2026-12-24T18:59:59Z",
+ "run_id": "run-2026-12-24T1859",
  "healthy": true,
  "stages": {
   "ingest_prices": {
    "stage": "ingest_prices",
    "ok": true,
-   "message": "11 new price snapshots",
-   "started_at": "2026-12-24T06:18:13Z",
-   "ended_at": "2026-12-24T06:18:25Z",
-   "count": 11
+   "message": "28 new price snapshots",
+   "started_at": "2026-12-24T18:53:14Z",
+   "ended_at": "2026-12-24T18:53:22Z",
+   "count": 28
   },
   "ingest_news": {
    "stage": "ingest_news",
    "ok": true,
-   "message": "119 new items (rss 34, gdelt 0, disasters 26, asset 59, pruned 197)",
-   "started_at": "2026-12-24T06:18:25Z",
-   "ended_at": "2026-12-24T06:19:14Z",
-   "count": 119
+   "message": "151 new items (rss 38, gdelt 0, disasters 22, asset 91, pruned 3)",
+   "started_at": "2026-12-24T18:53:22Z",
+   "ended_at": "2026-12-24T18:54:10Z",
+   "count": 151
   },
   "extract": {
    "stage": "extract",
    "ok": true,
-   "message": "118 events extracted from 118 items",
-   "started_at": "2026-12-24T06:19:14Z",
-   "ended_at": "2026-12-24T06:24:50Z",
-   "count": 118
+   "message": "133 events extracted from 133 items; 6 unread left for next run",
+   "started_at": "2026-12-24T18:54:10Z",
+   "ended_at": "2026-12-24T18:57:59Z",
+   "count": 133
   },
   "explain": {
    "stage": "explain",
    "ok": true,
-   "message": "11 new moves, 9 new causal notes",
-   "started_at": "2026-12-24T06:24:50Z",
-   "ended_at": "2026-12-24T06:25:08Z",
-   "count": 9
+   "message": "28 new moves, 4 new causal notes",
+   "started_at": "2026-12-24T18:57:59Z",
+   "ended_at": "2026-12-24T18:58:15Z",
+   "count": 4
   },
   "predict": {
    "stage": "predict",
    "ok": true,
-   "message": "3 predictions from 16 events; 51 new events left for next run",
-   "started_at": "2026-12-24T06:25:08Z",
-   "ended_at": "2026-12-24T06:27:09Z",
-   "count": 3
+   "message": "6 predictions from 16 events; 1 duplicate call(s) dropped; 39 new events left for next run",
+   "started_at": "2026-12-24T18:58:15Z",
+   "ended_at": "2026-12-24T18:59:57Z",
+   "count": 6
   },
   "resolve": {
    "stage": "resolve",
    "ok": true,
-   "message": "3 resolved, 0 voided, 3 waiting for a close",
-   "started_at": "2026-12-24T06:27:09Z",
-   "ended_at": "2026-12-24T06:27:09Z",
+   "message": "3 resolved, 0 voided, 0 waiting for a close",
+   "started_at": "2026-12-24T18:59:57Z",
+   "ended_at": "2026-12-24T18:59:57Z",
    "count": 3
   },
   "reflect": {
    "stage": "reflect",
    "ok": true,
-   "message": "accuracy 34.9% (484/1388), 1 reflection note(s)",
-   "started_at": "2026-12-24T06:27:09Z",
-   "ended_at": "2026-12-24T06:27:10Z",
+   "message": "accuracy 34.9% (486/1391), 1 reflection note(s)",
+   "started_at": "2026-12-24T18:59:57Z",
+   "ended_at": "2026-12-24T18:59:59Z",
    "count": 1
   }
  },
  "llm_usage": {
-  "run_started_utc": "2026-12-24T06:18:13Z",
+  "run_started_utc": "2026-12-24T18:53:14Z",
   "by_model": [
    {
     "provider": "groq",
     "model": "openai/gpt-oss-120b",
-    "calls": 27,
-    "ok": 20,
-    "errors": 7,
-    "prompt_tokens": 25025,
-    "completion_tokens": 17508,
-    "total_tokens": 42533
+    "calls": 25,
+    "ok": 17,
+    "errors": 8,
+    "prompt_tokens": 26793,
+    "completion_tokens": 18637,
+    "total_tokens": 45430
    },
    {
     "provider": "groq",
@@ -80,9 +80,9 @@
     "calls": 29,
     "ok": 19,
     "errors": 10,
-    "prompt_tokens": 25473,
-    "completion_tokens": 21456,
-    "total_tokens": 46929
+    "prompt_tokens": 24115,
+    "completion_tokens": 24012,
+    "total_tokens": 48127
    },
    {
     "provider": "openrouter",
@@ -108,58 +108,38 @@
     "provider": "openrouter",
     "model": "liquid/lfm-3-1.7b:free",
     "calls": 5,
-    "ok": 4,
-    "errors": 1,
-    "prompt_tokens": 6298,
-    "completion_tokens": 19008,
-    "total_tokens": 25306
+    "ok": 5,
+    "errors": 0,
+    "prompt_tokens": 7835,
+    "completion_tokens": 29164,
+    "total_tokens": 36999
    },
    {
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
-    "calls": 1,
-    "ok": 0,
+    "calls": 2,
+    "ok": 1,
     "errors": 1,
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "total_tokens": 0
-   },
-   {
-    "provider": "openrouter",
-    "model": "openrouter/free",
-    "calls": 1,
-    "ok": 0,
-    "errors": 1,
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "total_tokens": 0
+    "prompt_tokens": 1742,
+    "completion_tokens": 2537,
+    "total_tokens": 4279
    },
    {
     "provider": "openrouter",
     "model": "particle-ai/particle-1:free",
-    "calls": 8,
+    "calls": 10,
     "ok": 3,
-    "errors": 5,
-    "prompt_tokens": 5636,
-    "completion_tokens": 1866,
-    "total_tokens": 7502
+    "errors": 7,
+    "prompt_tokens": 5524,
+    "completion_tokens": 1252,
+    "total_tokens": 6776
    },
    {
     "provider": "openrouter",
     "model": "prime-intellect/intellect-4:free",
-    "calls": 5,
+    "calls": 7,
     "ok": 0,
-    "errors": 5,
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "total_tokens": 0
-   },
-   {
-    "provider": "openrouter",
-    "model": "recursive/flint-v1.1:free",
-    "calls": 1,
-    "ok": 0,
-    "errors": 1,
+    "errors": 7,
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0
@@ -167,29 +147,19 @@
    {
     "provider": "openrouter",
     "model": "z-ai/glm-5.3:free",
-    "calls": 5,
-    "ok": 0,
-    "errors": 5,
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "total_tokens": 0
-   },
-   {
-    "provider": "openrouter",
-    "model": "~recursive/flint-latest:free",
-    "calls": 1,
-    "ok": 0,
-    "errors": 1,
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "total_tokens": 0
+    "calls": 7,
+    "ok": 1,
+    "errors": 6,
+    "prompt_tokens": 1758,
+    "completion_tokens": 1001,
+    "total_tokens": 2759
    },
    {
     "provider": "openrouter",
     "model": "~z-ai/glm-latest:free",
-    "calls": 5,
+    "calls": 6,
     "ok": 0,
-    "errors": 5,
+    "errors": 6,
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0
